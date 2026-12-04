@@ -862,3 +862,21 @@ html.no-scroll { overflow: hidden; }
 .interlude.is-static .interlude-steps { margin-top: 0; pointer-events: auto; padding: 4vh 0 10vh; }
 .interlude.is-static .interlude-steps .step { min-height: 0; padding: 6px var(--gutter); }
 .interlude.is-static .card { opacity: 1; width: 100%; }
+
+/* ---------------- The Leak: a short transition, not a full chapter ---------------- */
+.leak-note {
+  padding: 14vh var(--gutter);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.leak-inner { max-width: 900px; }
+.leak-note h2 {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(28px, 3.4vw, 44px);
+  line-height: 1.05;
+  color: var(--ink-2);
+  margin: 0 0 10px;
+}
+.leak-note .question { font-size: 18px; }
+.leak-note .status { margin-top: 18px; text-transform: none; letter-spacing: 0.02em; font-size: 13px; }

@@ -1,12 +1,12 @@
 # Interlude (after The Scars): Extraction, Exports and Income
 
-One chart with three lines, indexed to **2015 = 100**, covering 2015–2024. The lines appear in sequence: physical mineral output, then official mineral exports, then real GDP per person. The final state shows all three.
+One chart with three lines, indexed to **2015 = 100**, covering 2015–2024. The lines appear in sequence: combined mineral output, then official mineral exports, then real GDP per person. The final state shows all three.
 
 ## Result
 
 | 2015 → 2024 | Index 2024 | Change |
 |---|---|---|
-| Physical mineral output (copper + cobalt + tin, at fixed 2015 prices) | 297.0 | **+197%** |
+| Combined mineral output, fixed 2015 prices (copper + cobalt + tin) | 297.0 | **+197%** |
 | Official mineral exports (same three minerals, constant 2015 US$) | 316.3 | **+216%** |
 | Real GDP per person (constant 2015 US$) | 111.8 | **+12%** |
 
@@ -16,7 +16,7 @@ One chart with three lines, indexed to **2015 = 100**, covering 2015–2024. The
 
 ## Series
 
-- **Physical mineral output.** USGS mine production (metal content) of copper, cobalt and tin, each multiplied by its 2015 average price and summed. Holding prices at 2015 levels removes commodity-price swings, so the line tracks quantities only. Copper is weighted most heavily because it has the largest value.
+- **Combined mineral output, fixed 2015 prices.** USGS mine production (metal content) of copper, cobalt and tin, each multiplied by its 2015 average price and summed. Holding prices at 2015 levels removes commodity-price swings, so the line tracks quantities only. Copper is weighted most heavily because it has the largest value.
 - **Official mineral exports.** UN Comtrade, DRC as reporter, partner World, exports FOB, summed over HS 2603, 7401, 7402, 7403 (copper), 2605, 2822, 8105 (cobalt) and 2609, 8001 (tin), and divided by the US GDP implicit price deflator (BEA, rebased to 2015 = 1). This is a value series, so it still moves with prices; the 2018 peak reflects that year's cobalt price.
 - **Real GDP per person.** World Bank, World Development Indicators, indicator NY.GDP.PCAP.KD, *GDP per capita (constant 2015 US$)*. Checked against the World Bank API (database updated 11 Nov 2026): the 2015 constant-dollar value equals the 2015 current-dollar value (US$495.8), which confirms the 2015 base. FRED mirrors the same numbers as series NYGDPPCAPKDCOD but labels them "2010 U.S. Dollars"; that label is out of date, so the World Bank is cited as the source.
 

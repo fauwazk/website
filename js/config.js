@@ -247,17 +247,15 @@ window.ATLAS = {
         layers: { provinces: 1, roads: 1, conflictLow: 1, conflictHigh: 1, gold: 0.4, t3: 0.4, cuco: 0.4, cities: 1 } },
       { bounds: [[12.2, -13.5], [31.3, 5.4]],
         layers: { provinces: 1, roads: 1, conflictLow: 1, conflictHigh: 1, gold: 1, t3: 1, cuco: 1, cities: 1 } },
+      // Proximity + extreme end (one step): lower classes dimmed so the 182+ cells stand out
       { bounds: [[12.2, -13.5], [31.3, 5.4]],
-        layers: { provinces: 1, roads: 1, conflictLow: 1, conflictHigh: 1, gold: 0.55, t3: 0.55, cuco: 0.55, cities: 1 } },
-      { bounds: [[25.2, -5.6], [31.6, 3.6]],
-        layers: { provinces: 1, roads: 1, conflictLow: 0.3, conflictHigh: 1, gold: 1, t3: 0.3, cuco: 0.3, cities: 1 } },
+        layers: { provinces: 1, roads: 1, conflictLow: 0.45, conflictHigh: 1, gold: 0.55, t3: 0.55, cuco: 0.55, cities: 1 } },
       // CONTROL: the same mine points, coloured by recorded control
       { mode: "control", bounds: [[12.2, -13.5], [31.3, 5.4]],
         layers: { provinces: 1, roads: 1, conflictLow: 1, conflictHigh: 1, gold: 1, t3: 1, cuco: 1, other: 1, cities: 1 } },
+      // Behaviours + conclusion
       { mode: "control", bounds: [[12.2, -13.5], [31.3, 5.4]],
         layers: { provinces: 1, roads: 1, conflictLow: 1, conflictHigh: 1, gold: 1, t3: 1, cuco: 1, other: 1, cities: 1 } },
-      { bounds: [[12.2, -13.5], [31.3, 5.4]],
-        layers: { provinces: 1, roads: 1, conflictLow: 1, conflictHigh: 1, gold: 1, t3: 1, cuco: 1, cities: 1 } },
     ],
 
     /* ---------- CONTROL mode ----------
