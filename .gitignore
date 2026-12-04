@@ -1,0 +1,13 @@
+# Google Drive / Windows clutter
+desktop.ini
+Thumbs.db
+image.png
+
+# Working notes (kept locally, not published)
+AUDIT.md
+CLAUDE.md
+HANDOFF_for_VS_Code.md
+data/map5_the-fracture/NOTES_for_VS_Code.md
+
+# Editor settings
+.vscode/

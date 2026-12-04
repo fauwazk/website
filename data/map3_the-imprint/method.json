@@ -1,0 +1,164 @@
+{
+  "map": "INFRASTRUCTURE — The Imprint",
+  "question": "What territorial systems made extraction possible?",
+  "steps": [
+    {
+      "id": "sources",
+      "category": "Datasets used",
+      "title": "Four sources, one archive",
+      "text": "The archival anchor is Achille Dardano's 'Africa' (1933, 1:10,000,000), drawn by the Italian Ministry of Colonies' cartographic service for the shipping company Navigazione Libera Triestina — a map made to sell sea routes. Around it: CShapes 2.0 for 1933 political boundaries, the USGS Africa minerals & infrastructure geodatabase (rail, ports, mineral deposits and facilities), and Natural Earth lakes.",
+      "layers": [
+        "colonial_boundaries_1933"
+      ],
+      "raster": "dardano"
+    },
+    {
+      "id": "georef",
+      "category": "Spatial choices",
+      "title": "Putting a 1933 sheet on a modern globe",
+      "text": "The printed latitude/longitude grid fits a Lambert azimuthal equal-area projection centred on 0°, 20°E. 223 grid intersections were detected automatically across the whole sheet and used as control points; a thin-plate correction absorbs paper stretch and fold lines.",
+      "layers": [
+        "georef_control_points"
+      ],
+      "raster": "dardano",
+      "uncertainty": "Cross-validated accuracy ≈ 4 px ≈ 3.4 km on the ground (0.3 mm on paper). Residuals before correction are stored per point (residual_km_projection_only)."
+    },
+    {
+      "id": "reading",
+      "category": "Cleaning & interpretation",
+      "title": "Reading the legend",
+      "text": "'Ferrovie costruite' (solid red) and 'in costruzione' (dashed red) are railways. 'Linea del Congo', 'Linea celere Sud-Africa' and 'Linea del periplo' are not overland routes but the company's sea lines — the map's real subject. The overland corridor is carried only by the red railway symbols.",
+      "layers": [
+        "railways_constructed_1933_all",
+        "shipping_lines_lnt_1933"
+      ],
+      "raster": "dardano"
+    },
+    {
+      "id": "rail_selection",
+      "category": "Cleaning & merging",
+      "title": "Choosing 1933 lines from today's network",
+      "text": "Rather than tracing lines by hand, every modern rail segment was scored by how much of it sits on Dardano's red ink. Each 1933 line was then routed station-to-station along the modern track, preferring high-scoring segments. This keeps geometry clean while letting the archive decide which lines existed.",
+      "layers": [
+        "modern_rail_scored",
+        "railways_constructed_1933_all"
+      ],
+      "uncertainty": "Modern alignments can differ from 1933 alignments (e.g. Matadi–Léopoldville was realigned in 1932). Each line keeps a 'dardano_match' score; Stanleyville–Ponthierville scores 0 because Dardano draws it faintly and offset, although it is on the map."
+    },
+    {
+      "id": "archive_errors",
+      "category": "What remains uncertain",
+      "title": "Where the archive is wrong — or imagined",
+      "text": "Dardano draws Tenke–Dilolo as under construction, though it opened in 1931, and the Congo–Océan line as complete a year before it opened (1934). Three dashed Congo lines were never built: Léopoldville–Basongo (an all-Belgian route), Stanleyville–Kilo (towards the Kilo-Moto gold fields) and a branch towards the Nile. They were traced directly from the scan.",
+      "layers": [
+        "railways_under_construction_1933",
+        "mineral_deposits"
+      ],
+      "raster": "dardano"
+    },
+    {
+      "id": "shipping",
+      "category": "Cleaning & merging",
+      "title": "From broken ink to port-to-port routes",
+      "text": "Colour extraction returned the sea routes in fragments — broken under labels and polluted by legend samples and the coloured underlines of island names. Ports of call were read from where each line meets a port dot; each leg was redrawn as the shortest path through water that stays on Dardano's ink, then smoothed.",
+      "layers": [
+        "shipping_raw_ink",
+        "shipping_lines_lnt_1933",
+        "ports_1933"
+      ],
+      "uncertainty": "Ports of call are a reading of the map, not a timetable; a few (e.g. Zanzibar vs Dar es Salaam) are judgement calls."
+    },
+    {
+      "id": "excluded",
+      "category": "What was excluded",
+      "title": "What the map leaves out",
+      "text": "Principal caravan routes (indistinguishable from roads at this scale), dotted feeder services (e.g. Lüderitz), the dotted Congo-line continuation along Angola, and the South African network beyond what shows the southern continuation. The analysis layer drops 'regional context' lines so that the corridor, not South Africa, carries the argument.",
+      "layers": [
+        "railways_constructed_1933_all",
+        "railways_constructed_1933"
+      ]
+    },
+    {
+      "id": "minerals",
+      "category": "What remains uncertain",
+      "title": "A present-day mineral geography",
+      "text": "The mineral points are USGS data from around 2018, not 1933. Deposits are geological and can fairly be compared with the 1933 network; facilities are today's mines and plants and belong to the 'what does it look like today' step.",
+      "layers": [
+        "mineral_deposits",
+        "mineral_facilities_present"
+      ]
+    },
+    {
+      "id": "buffers",
+      "category": "Buffers / thresholds",
+      "title": "How close is extraction to the rail?",
+      "text": "Buffers of 25, 50 and 100 km around the analysis railways count deposits against all deposits in the 1933 study region. Copper/cobalt sits overwhelmingly on the corridor; gold and tin/tantalum/tungsten largely do not.",
+      "layers": [
+        "rail_buffer_25km",
+        "rail_buffer_50km",
+        "rail_buffer_100km",
+        "study_region_1933_dissolve",
+        "mineral_deposits"
+      ],
+      "interaction": {
+        "type": "slider",
+        "options": [
+          25,
+          50,
+          100
+        ],
+        "data": "data/buffer_stats.json",
+        "shows": "percent_of_study_region"
+      },
+      "result_percent": {
+        "25": {
+          "Copper / cobalt": 56.0,
+          "Diamond": 13.3,
+          "Gold": 15.9,
+          "Industrial / other": 8.7,
+          "Other metals": 9.1,
+          "Tin / tantalum / tungsten (3T)": 2.5,
+          "Uranium": 33.3
+        },
+        "50": {
+          "Copper / cobalt": 65.9,
+          "Diamond": 13.3,
+          "Gold": 19.7,
+          "Industrial / other": 15.2,
+          "Other metals": 27.0,
+          "Tin / tantalum / tungsten (3T)": 7.5,
+          "Uranium": 33.3
+        },
+        "100": {
+          "Copper / cobalt": 71.4,
+          "Diamond": 20.0,
+          "Gold": 27.3,
+          "Industrial / other": 35.9,
+          "Other metals": 37.3,
+          "Tin / tantalum / tungsten (3T)": 20.0,
+          "Uranium": 33.3
+        }
+      }
+    },
+    {
+      "id": "assumption",
+      "category": "Changing one assumption",
+      "title": "If the threshold changes",
+      "text": "At 25 km, 56.0% of copper/cobalt deposits lie near the 1933 rail; at 100 km, 71.4%. Gold rises from 15.9% to 27.3%; tin/tantalum/tungsten from 2.5% to 20.0%. The ranking never changes — the claim does not depend on the threshold, only its strength does.",
+      "layers": [
+        "rail_buffer_25km",
+        "rail_buffer_100km",
+        "mineral_deposits"
+      ],
+      "interaction": {
+        "type": "slider",
+        "options": [
+          25,
+          50,
+          100
+        ],
+        "data": "data/buffer_stats.json"
+      }
+    }
+  ]
+}

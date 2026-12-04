@@ -1,0 +1,12 @@
+Commodity,Price Unit,2021,2022,2023,2024,2025,Price Source,Column1
+Cobalt,USD/metric ton (converted from USGS USD/lb),51081.10614826451,63559.2701879355,34127.558186238006,26102.731842704,33069.33932775,USGS MCS2026 LME annual cash price; converted from USD/lb,
+Copper,USD/metric ton,9317.0,8822.0,8490.0,9142.0,9947.0,"World Bank Pink Sheet, annual nominal price",
+Lead,USD/metric ton,2200.0,2151.0,2136.0,2069.0,1962.0,"World Bank Pink Sheet, annual nominal price",
+Tin,USD/metric ton,32384.0,31335.0,25938.0,30066.0,34059.0,"World Bank Pink Sheet, annual nominal price",
+Nickel,USD/metric ton,18465.0,25834.0,21521.0,16814.0,15162.0,"World Bank Pink Sheet, annual nominal price",
+Zinc,USD/metric ton,3003.0,3481.0,2653.0,2776.0,2868.0,"World Bank Pink Sheet, annual nominal price",
+Gold,USD/troy oz,1800.0,1801.0,1943.0,2388.0,3442.0,"World Bank Pink Sheet, annual nominal price",
+Platinum,USD/troy oz,1091.0,962.0,966.0,955.0,1278.0,"World Bank Pink Sheet, annual nominal price",
+Silver,USD/troy oz,25.2,21.8,23.4,28.3,39.8,"World Bank Pink Sheet, annual nominal price",
+Iron Ore,"USD/dry metric ton, 62% Fe CFR China",161.7,121.3,120.6,109.4,100.2,"World Bank Pink Sheet, annual nominal price",
+Phosphate Rock,USD/metric ton,123.2,266.2,321.7,152.5,152.5,"World Bank Pink Sheet, annual nominal price",

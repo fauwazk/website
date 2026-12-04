@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Geographies of Extraction</title>
+  <meta name="description" content="An interactive atlas of extraction, infrastructure, circulation and sovereignty, centred on the Democratic Republic of the Congo.">
+
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="essay">
+
+  <!-- Top bar -->
+  <header class="site-bar">
+    <a class="site-title" href="#top">The Geographies of Extraction</a>
+    <nav class="site-nav" aria-label="Chapters">
+      <a href="#unequal-earths" data-chapter="unequal-earths" title="Distribution: Unequal Earths">01</a>
+      <a href="#the-scars" data-chapter="the-scars" title="Landscape: The Scars">02</a>
+      <a href="#the-imprint" data-chapter="the-imprint" title="Infrastructure: The Imprint">03</a>
+      <a href="#the-leak" data-chapter="the-leak" title="Circulation: The Leak">04</a>
+      <a href="#the-fracture" data-chapter="the-fracture" title="Sovereignty: The Fracture">05</a>
+      <a class="methods-link" href="methods.html">How this was made</a>
+    </nav>
+  </header>
+
+  <div id="tooltip" hidden></div>
+
+  <!-- ============================== OPENING ============================== -->
+  <section class="hero" id="top">
+    <figure class="hero-art">
+      <img src="assets/artwork/0_Geographies_of_Extraction.gif" alt="A dark painted horizon over an industrial plain, with a low warehouse under a heavy sky.">
+    </figure>
+    <div class="hero-text">
+      <p class="kicker">An atlas in five parts</p>
+      <h1>The Geographies of Extraction</h1>
+      <ol class="sequence" aria-label="The five parts">
+        <li>Distribution</li><li>Landscape</li><li>Infrastructure</li><li>Circulation</li><li>Sovereignty</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="opening">
+    <p>Extraction is often mapped as a question of location: where resources are found, how much is produced, and which countries supply them. This project begins there, but does not stay there. It follows extraction outward into the landscapes, infrastructures and routes that make mineral economies possible, and into the forms of control that accumulate around them.</p>
+    <p>The Democratic Republic of the Congo sits at the centre of this story. Its mineral wealth is extraordinary, but it does not produce a single extractive geography. Copper and cobalt, gold and the 3Ts move through different landscapes, infrastructures and networks. Their value is captured, moved and contested in different ways.</p>
+    <p>The maps that follow ask what changes when extraction is understood not simply as a mine, but as a territorial system.</p>
+  </section>
+
+  <!-- ===================== 01 DISTRIBUTION: UNEQUAL EARTHS ===================== -->
+  <section class="chapter" id="unequal-earths">
+    <header class="chapter-head has-art">
+      <figure class="chapter-art">
+        <img src="assets/artwork/1_Unequal_Earths.gif" alt="Painted hands cradling a rock that glows with blue ore." loading="lazy">
+      </figure>
+      <div class="chapter-title">
+        <p class="kicker">01 · Distribution</p>
+        <h2>Unequal Earths</h2>
+        <p class="question">Where is extraction concentrated globally?</p>
+      </div>
+    </header>
+
+    <div class="scrolly">
+      <div class="sticky">
+        <div class="map-frame" id="unequal-map" data-mode="geography"></div>
+
+        <div class="map-ui">
+          <div class="mode-switch" id="unequal-modes" role="group" aria-label="Map view">
+            <button data-mode="geography" aria-pressed="true">Geography</button>
+            <button data-mode="dependency" aria-pressed="false">Dependency</button>
+          </div>
+          <div class="legend-block">
+            <p class="legend-title">Selected-mineral production value as a share of GDP, 2021–2025 mean
+              <button class="info-btn" data-info="unequal-info" aria-label="About this measure">i</button></p>
+            <ul class="legend legend-row" id="unequal-legend"></ul>
+            <div class="info-pop" id="unequal-info" hidden>
+              <p><strong>What the index measures.</strong> For each year from 2021 to 2025, the estimated value of eleven mined commodities (production × that year's price) is divided by GDP. The map shows the five-year mean.</p>
+              <p>It compares production value with the size of the economy. It is not mining's share of GDP, and not profit, rent or tax revenue.</p>
+              <p><a href="methods.html#unequal">How this map was made →</a></p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="steps">
+        <div class="step"><div class="card">
+          <p>Mineral production is normally represented through tonnes, reserves or export value. Those measures describe scale, but they do not show what extraction means relative to the economy in which it occurs.</p>
+        </div></div>
+        <div class="step"><div class="card">
+          <p>Here, the annual value of eleven selected minerals is compared with each country's GDP and averaged across 2021–2025. The map therefore measures something closer to economic exposure: how large mineral extraction is in relation to the economy around it.</p>
+        </div></div>
+        <div class="step"><div class="card">
+          <p>The first view keeps the familiar geography of the world. The second distorts that geography according to the same index.</p>
+          <p class="hint">Switch between <em>Geography</em> and <em>Dependency</em> at any point, below the map.</p>
+        </div></div>
+        <div class="step"><div class="card">
+          <p>The Democratic Republic of the Congo expands dramatically. Across the five-year period, the estimated value of the selected minerals was equivalent to roughly <strong><span data-stat="index:COD">42%</span></strong> of annual GDP, the highest value among countries with complete data.</p>
+          <p class="more"><a href="methods.html#unequal">How this map was made →</a></p>
+        </div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 02 LANDSCAPE: THE SCARS ===================== -->
+  <section class="chapter" id="the-scars">
+    <header class="chapter-head has-art">
+      <figure class="chapter-art">
+        <img src="assets/artwork/2_The_Scars.gif" alt="Workers digging along the terraces of an open pit, seams of blue ore glowing beside dark water." loading="lazy">
+      </figure>
+      <div class="chapter-title">
+        <p class="kicker">02 · Landscape</p>
+        <h2>The Scars</h2>
+        <p class="question">What does extraction physically produce on the ground?</p>
+      </div>
+    </header>
+
+    <!-- Opening (draft text) -->
+    <div class="scars-text">
+      <p class="lede">Extraction is often mapped as a point. From above, it is anything but.</p>
+      <p>Pits expand. Forest edges retreat. Roads appear. Settlements shift. Water collects where land has been removed.</p>
+      <p>The mine is not a location. It is a changing landscape.</p>
+    </div>
+
+    <!-- The atlas: a field of images, a mineral filter and a locator map -->
+    <div class="scars-atlas" id="scars-atlas">
+      <div class="scars-bar">
+        <div class="scars-filters" id="scars-filters" role="group" aria-label="Filter sites by mineral"></div>
+        <p class="scars-count" id="scars-count"></p>
+      </div>
+      <div class="scars-field">
+        <div class="scars-grid" id="scars-grid" aria-label="Satellite images of mine sites"></div>
+        <aside class="scars-locator">
+          <svg id="scars-map" role="img" aria-label="Map of the Democratic Republic of the Congo showing where each site is"></svg>
+          <ul class="legend">
+            <li><span class="sw dot" style="--c:#c8a45d"></span>Gold</li>
+            <li><span class="sw dot" style="--c:#5e8fbf"></span>Copper / cobalt</li>
+            <li><span class="sw dot" style="--c:#8d8d8d"></span>3T: tin, tantalum, tungsten</li>
+          </ul>
+          <p class="scars-note">Hover over an image to see its latest date; click an image or a point to open the site. Imagery: Google Earth historical imagery; providers and dates are given with each image. <a href="methods.html#scars">How this was made →</a></p>
+        </aside>
+      </div>
+    </div>
+
+    <!-- Time (draft text) -->
+    <div class="scars-text">
+      <p class="lede">Opening a site changes the question from <em>where is extraction?</em> to <em>what happened here?</em></p>
+      <p>Each site was photographed from one fixed position on every available date. In the viewer, hover over the years to move between the real images; nothing is drawn in between.</p>
+    </div>
+
+    <!-- Four anchor landscapes -->
+    <div class="scars-cases">
+      <p class="kicker">Four landscapes</p>
+      <ol class="case-list" id="scars-cases"></ol>
+    </div>
+
+    <!-- Closing (draft text) -->
+    <div class="scars-text scars-close">
+      <p class="lede">The scar does not end at the edge of the pit.</p>
+      <p>Extraction requires routes, infrastructures and territorial systems that extend far beyond the site itself.</p>
+    </div>
+
+    <!-- Site viewer. Nothing is laid over the image: date, note and credit sit below it. -->
+    <div class="scars-viewer" id="scars-viewer" role="dialog" aria-modal="true" aria-labelledby="sv-title" hidden>
+      <div class="sv-panel">
+        <header class="sv-top">
+          <p class="sv-title" id="sv-title"><span class="sv-n"></span><span class="sv-name"></span></p>
+          <p class="sv-sub"><span class="sv-mineral"></span><span class="sv-place"></span></p>
+          <div class="sv-nav">
+            <button type="button" class="sv-prev" aria-label="Previous site">←</button>
+            <button type="button" class="sv-next" aria-label="Next site">→</button>
+            <button type="button" class="sv-close" aria-label="Close the viewer">Close ✕</button>
+          </div>
+        </header>
+        <div class="sv-body">
+          <div class="sv-host"></div>
+          <aside class="sv-side">
+            <svg class="sv-locator" role="img" aria-label="Location of this site in the DRC"></svg>
+            <p class="sv-change"></p>
+            <div class="sv-story" hidden></div>
+            <dl class="sv-facts"></dl>
+            <p class="sv-hint">Hover a year to preview it, click to stay on it · ← → steps · Esc closes</p>
+            <p class="sv-hint"><a href="methods.html#scars">Sources and image provenance →</a></p>
+          </aside>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== INTERLUDE (not a numbered chapter) =====================
+       The chart is made outside this site (data/interlude_prosperity/) and is
+       embedded unchanged. The scroll sends it its step: 1 output, 2 + exports,
+       3 + GDP per person. On narrow screens it simply shows step 3. -->
+  <section class="interlude" id="interlude" aria-labelledby="interlude-title">
+    <div class="interlude-head">
+      <p class="kicker">Interlude</p>
+      <h2 id="interlude-title">Extraction, Exports and Income</h2>
+      <p>Between 2015 and 2024, the physical output of copper, cobalt and tin from the DRC nearly tripled. Official exports increased at a similar rate, while real GDP per person rose by 12%.</p>
+      <p>The three measures did not grow at the same pace.</p>
+    </div>
+
+    <div class="interlude-scrolly">
+      <div class="interlude-sticky">
+        <div class="interlude-chart">
+          <iframe id="interlude-frame" title="Line chart: physical mineral output, official mineral exports and real GDP per person in the DRC, index 2015 = 100, 2015 to 2024" loading="lazy"></iframe>
+          <details class="interlude-sources">
+            <summary>Sources and method</summary>
+            <p>One chart, three lines, indexed to 2015 = 100. <strong>Physical mineral output</strong>: USGS mine production of copper, cobalt and tin (metal content), valued at fixed 2015 prices, so price swings are removed. <strong>Official mineral exports</strong>: the same minerals as declared by the DRC to UN Comtrade, in constant 2015 US$ (US GDP deflator); this line still moves with prices. <strong>Real GDP per person</strong>: World Bank WDI, constant 2015 US$.</p>
+            <p>The chart shows that the three measures grew at different rates. It does not identify why. GDP per person is an average and says nothing about distribution.</p>
+            <p><a href="data/interlude_prosperity/METHODS_interlude.md" target="_blank" rel="noopener">Full sources and method notes →</a></p>
+          </details>
+        </div>
+      </div>
+      <div class="interlude-steps">
+        <div class="step"><div class="card"><p>Physical mineral output, valued at fixed 2015 prices: <strong>+197%</strong>.</p></div></div>
+        <div class="step"><div class="card"><p>Official mineral exports: <strong>+216%</strong>.</p></div></div>
+        <div class="step"><div class="card"><p>Real GDP per person: <strong>+12%</strong>.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 03 INFRASTRUCTURE: THE IMPRINT ===================== -->
+  <section class="chapter" id="the-imprint">
+    <header class="chapter-head has-art">
+      <figure class="chapter-art">
+        <img src="assets/artwork/3_The_Imprint.gif" alt="An aerial view of a railway curving across dark ground from a glowing blue open pit, a train moving along it." loading="lazy">
+      </figure>
+      <div class="chapter-title">
+        <p class="kicker">03 · Infrastructure</p>
+        <h2>The Imprint</h2>
+        <p class="question">What territorial systems made extraction possible?</p>
+      </div>
+    </header>
+
+    <div class="scrolly">
+      <div class="sticky">
+        <div class="map-frame" id="imprint-map"></div>
+
+        <div class="map-ui">
+          <div class="layer-bar">
+            <div id="imprint-toggles" class="toggle-row"></div>
+            <label class="archive-control">
+              <input type="checkbox" id="archive-toggle">
+              <span class="label">Dardano 1933</span>
+              <input type="range" id="archive-opacity" min="0" max="100" value="75" aria-label="Opacity of the 1933 map">
+            </label>
+            <button class="info-btn" data-info="imprint-info" aria-label="About this map">i</button>
+          </div>
+          <div class="info-pop" id="imprint-info" hidden>
+            <p><strong>Railways, ports and sea routes</strong> are reconstructed from Achille Dardano's 1933 map of Africa, made for the shipping company Navigazione Libera Triestina.</p>
+            <p><strong>Mineral deposits</strong> are present-day USGS records, not a 1933 inventory. They are overlaid to compare later-known geology with the historical network.</p>
+            <p><a href="methods.html#imprint">How this map was made →</a></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="steps">
+        <div class="step"><div class="card">
+          <p class="lede">Extraction does not begin at the mine.</p>
+          <p>By the early twentieth century, mineral territories in Central and southern Africa were already being organised through railways, ports and shipping routes that moved resources across colonial boundaries and toward distant markets.</p>
+          <ul class="legend">
+            <li><span class="sw fill" style="--c:#34302a; --o:#b8b8b8"></span>Belgian Congo, 1933</li>
+            <li><span class="sw fill" style="--c:#171717; --o:#3a3a3a"></span>Other colonial territories</li>
+          </ul>
+        </div></div>
+
+        <div class="step"><div class="card">
+          <p>Achille Dardano's 1933 map makes this territorial system unusually visible. Katanga appears not as an isolated mining region but as part of a wider network extending through neighbouring territories.</p>
+          <ul class="legend">
+            <li><span class="sw line" style="--c:#d95c59"></span>Katanga export corridor</li>
+            <li><span class="sw line thin" style="--c:#b54e4b"></span>Other railways, by 1933</li>
+            <li><span class="sw dotted" style="--c:#8b4a47"></span>Shown under construction, never built</li>
+          </ul>
+        </div></div>
+
+        <div class="step"><div class="card">
+          <p>The network reaches outward to Atlantic and Indian Ocean ports.</p>
+          <p>The routes Dardano labels “Linea del Congo”, “Linea celere Sud-Africa” and “Linea del periplo” are shipping services of Navigazione Libera Triestina, the company the map was made for, not overland corridors. The overland connections from Katanga toward Rhodesia, Beira, South Africa and Lobito are carried by the railways.</p>
+          <ul class="legend">
+            <li><span class="sw star"></span>Ports</li>
+            <li><span class="sw line thin" style="--c:#6a6a6a"></span>Sea routes, Navigazione Libera Triestina</li>
+          </ul>
+          <p class="hint">Switch on <em>Dardano 1933</em> below the map to compare with the original sheet.</p>
+        </div></div>
+
+        <div class="step"><div class="card">
+          <p>The contemporary mineral deposits shown here are overlaid on that historical infrastructure. They are not evidence that every railway was built for a particular deposit. Instead, they allow us to ask how closely later-known mineral geographies align with the infrastructure inherited from an extractive territorial system.</p>
+          <ul class="legend">
+            <li><span class="sw dot" style="--c:#5e8fbf"></span>Copper / cobalt</li>
+            <li><span class="sw dot" style="--c:#c8a45d"></span>Gold</li>
+            <li><span class="sw dot" style="--c:#8d8d8d"></span>Other commodities</li>
+          </ul>
+        </div></div>
+
+        <div class="step"><div class="card">
+          <p>The pattern is particularly strong for copper and cobalt.</p>
+          <p>Within the historical study region, approximately <strong><span data-stat="buffer:Copper / cobalt:25">56%</span></strong> of mapped copper/cobalt deposits lie within 25 km of the analysed 1933 rail network. That rises to about <span data-stat="buffer:Copper / cobalt:50">66%</span> within 50 km and <span data-stat="buffer:Copper / cobalt:100">71%</span> within 100 km.</p>
+        </div></div>
+
+        <div class="step"><div class="card">
+          <p>Gold is much less tightly aligned: approximately <strong><span data-stat="buffer:Gold:25">16%</span></strong> lies within 25 km, <span data-stat="buffer:Gold:50">20%</span> within 50 km and <span data-stat="buffer:Gold:100">27%</span> within 100 km.</p>
+          <p>The difference does not establish causation. It does suggest that mineral economies do not share the same infrastructural geography. Copper and cobalt appear particularly embedded in a rail-oriented territorial system, while gold is considerably more dispersed.</p>
+          <p class="more"><a href="methods.html#imprint">How this map was made →</a></p>
+        </div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 04 CIRCULATION: THE LEAK (placeholder) ===================== -->
+  <section class="chapter placeholder" id="the-leak">
+    <header class="chapter-head has-art">
+      <figure class="chapter-art">
+        <img src="assets/artwork/4_The_Leak.gif" alt="Painted hands holding a rough stone lit with blue." loading="lazy">
+      </figure>
+      <div class="chapter-title">
+        <p class="kicker">04 · Circulation</p>
+        <h2>The Leak</h2>
+        <p class="question">How do different minerals leave the territory?</p>
+        <p class="status">In development</p>
+      </div>
+    </header>
+  </section>
+
+  <!-- ===================== 05 SOVEREIGNTY: THE FRACTURE ===================== -->
+  <section class="chapter" id="the-fracture">
+    <header class="chapter-head has-art">
+      <figure class="chapter-art">
+        <img src="assets/artwork/5_The_Fracture.gif" alt="A soldier seen from behind, rifle on his shoulder, facing a crowd behind coils of barbed wire beneath a dark hill." loading="lazy">
+      </figure>
+      <div class="chapter-title">
+        <p class="kicker">05 · Sovereignty</p>
+        <h2>The Fracture</h2>
+        <p class="question">What forms of control and instability form around different mineral economies?</p>
+      </div>
+    </header>
+
+    <div class="scrolly">
+      <div class="sticky">
+        <div class="map-frame" id="fracture-map"></div>
+
+        <div class="map-ui">
+          <div class="layer-bar">
+            <div class="mode-switch" id="fracture-mode" role="group" aria-label="Colour the mine sites by">
+              <button type="button" data-mode="mineral" aria-pressed="true">Mineral</button>
+              <button type="button" data-mode="control" aria-pressed="false">Control</button>
+            </div>
+            <div id="fracture-toggles" class="toggle-row"></div>
+            <ul class="control-legend" aria-label="Recorded control">
+              <li><span class="sw dot" style="--c:#d95c59"></span>Mixed coercive control</li>
+              <li><span class="sw dot" style="--c:#a94442"></span>Non-state armed group</li>
+              <li><span class="sw dot" style="--c:#7a3336"></span>State-force interference</li>
+              <li><span class="sw dot" style="--c:#8a8a8a"></span>State presence only</li>
+              <li><span class="sw dot" style="--c:#343434"></span>No recorded armed actor</li>
+            </ul>
+            <button class="info-btn" data-info="fracture-info" aria-label="About this map">i</button>
+          </div>
+          <div class="info-pop" id="fracture-info" hidden>
+            <p><strong>Conflict</strong>: events recorded by ACLED between January 2021 and October 2026, counted in 2,500 km² hexagons.</p>
+            <p><strong>Mine sites</strong>: IPIS's database of artisanal mine sites, one record per site. It is not a complete inventory of industrial mining.</p>
+            <p><strong>Control</strong>: armed actors and state forces recorded at or near each site on its latest IPIS visit (2009–2026). Mining police and ANR are counted as state bodies. “No recorded armed actor” means none was recorded on that visit, not that none was present.</p>
+            <p>The map shows spatial association, not cause.</p>
+            <p><a href="methods.html#fracture">How this map was made →</a></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="steps">
+        <div class="step"><div class="card">
+          <p class="step-title">A fractured mineral landscape</p>
+          <p class="lede">Mining does not produce one territorial geography in the Democratic Republic of the Congo.</p>
+          <p>Gold, 3T minerals and copper/cobalt occupy different regions, move through different production systems and intersect differently with the institutions and networks around them.</p>
+          <p>The mine sites shown here come from IPIS's artisanal-mining database. Repeated surveys of the same site have been reduced to one retained record per mine. Because the database records artisanal sites, it is not a complete inventory of industrial mining, particularly in the copper and cobalt south.</p>
+          <ul class="legend">
+            <li><span class="sw dot" style="--c:#c8a45d"></span>Gold</li>
+            <li><span class="sw dot" style="--c:#d5bc7a"></span>Gold + 3T</li>
+            <li><span class="sw dot" style="--c:#8d8d8d"></span>3T: tin, tantalum, tungsten</li>
+            <li><span class="sw dot" style="--c:#5e8fbf"></span>Copper / cobalt</li>
+          </ul>
+        </div></div>
+
+        <div class="step"><div class="card">
+          <p class="step-title">Conflict enters the map</p>
+          <p>Conflict events recorded by ACLED between 2021 and 2026 are aggregated here into 2,500 km² hexagons.</p>
+          <p>The result is not an even field. High-intensity conflict clusters strongly in particular parts of the country, especially along the eastern mineral landscape.</p>
+          <ul class="legend legend-ramp">
+            <li class="ramp-title">Recorded conflict events per hexagon</li>
+            <li><span class="sw fill" style="--c:#201416; --o:#201416"></span>1–4</li>
+            <li><span class="sw fill" style="--c:#5a2529; --o:#5a2529"></span>5–28</li>
+            <li><span class="sw fill" style="--c:#963c40; --o:#963c40"></span>29–181</li>
+            <li><span class="sw fill" style="--c:#d95c59; --o:#d95c59"></span>182 or more</li>
+          </ul>
+        </div></div>
+
+        <div class="step"><div class="card">
+          <p class="step-title">Not all mineral territories look the same</p>
+          <p>The overlap is uneven.</p>
+          <p>About a quarter of the hexagons containing only gold sites (<span data-stat="fracture:regimes.gold.high29">16</span> of <span data-stat="fracture:regimes.gold.n">65</span>) fall into the 29+ event classes. Where gold and 3T sites occur together, the share rises to <strong><span data-stat="fracture:regimes.gold_3t.high29_pct:pct">35.4%</span></strong> (<span data-stat="fracture:regimes.gold_3t.high29">23</span> of <span data-stat="fracture:regimes.gold_3t.n">65</span>).</p>
+          <p>By comparison, none of the <span data-stat="fracture:regimes.t3.n">28</span> hexagons with 3T sites but no gold, and none of the <span data-stat="fracture:regimes.cuco.n">17</span> copper/cobalt-only hexagons, reach that threshold.</p>
+          <p class="hint">Switch <em>Gold</em>, <em>3T</em> and <em>Copper / cobalt</em> on and off below the map to see each geography on its own.</p>
+        </div></div>
+
+        <div class="step"><div class="card">
+          <p class="step-title">Beyond the mine point</p>
+          <p>Conflict does not need to fall inside the same grid cell as a mine to belong to the same territorial system.</p>
+          <p>When the analysis expands to a 50 km zone around mapped mines, the contrast becomes sharper. About <strong><span data-stat="fracture:zone50.inside.high29_pct:pct">15.5%</span></strong> of hexagons intersecting this mining zone contain 29 or more recorded conflict events. Outside it, the figure is approximately <strong><span data-stat="fracture:zone50.outside.high29_pct:pct">0.6%</span></strong>.</p>
+          <p>High-intensity conflict is overwhelmingly concentrated within the wider geography of mapped mining.</p>
+        </div></div>
+
+        <div class="step"><div class="card">
+          <p class="step-title">The extreme end</p>
+          <p>All <span data-stat="fracture:extreme.n">22</span> hexagons in the highest conflict class, 182 or more recorded events, intersect the 50 km mining zone.</p>
+          <p>Gold is present in <strong><span data-stat="fracture:extreme.gold">17</span></strong> of them.</p>
+          <p>The pattern does not establish that extraction causes violence. It does show that the geography of extreme conflict is deeply entangled with the geography of extraction.</p>
+          <ul class="legend">
+            <li><span class="sw fill" style="--c:#d95c59; --o:#d95c59"></span>182 or more recorded events</li>
+          </ul>
+        </div></div>
+
+        <!-- CONTROL: the same points, read by recorded authority (numbers from control_stats.json) -->
+        <div class="step"><div class="card">
+          <p class="step-title">Who holds authority around the mine?</p>
+          <p class="lede">The same mine sites can be read another way: not by what is extracted, but by who is recorded exercising authority there.</p>
+          <p>IPIS visit records note armed actors and state forces at or near each site. Grouped into five forms of recorded control, the latest visit to each of the <span data-stat="fracture:mines.retained:int">3,469</span> sites gives:</p>
+          <ul class="legend legend-counts">
+            <li><span class="sw dot" style="--c:#d95c59"></span>Mixed coercive control<em><span data-stat="control:control.Mixed coercive control.sites:int">124</span> · <span data-stat="control:control.Mixed coercive control.pct:pct">3.6%</span></em></li>
+            <li><span class="sw dot" style="--c:#a94442"></span>Non-state armed group<em><span data-stat="control:control.Non-state armed group.sites:int">463</span> · <span data-stat="control:control.Non-state armed group.pct:pct">13.3%</span></em></li>
+            <li><span class="sw dot" style="--c:#7a3336"></span>State-force interference<em><span data-stat="control:control.State-force interference.sites:int">501</span> · <span data-stat="control:control.State-force interference.pct:pct">14.4%</span></em></li>
+            <li><span class="sw dot" style="--c:#8a8a8a"></span>State presence only<em><span data-stat="control:control.State presence only.sites:int">237</span> · <span data-stat="control:control.State presence only.pct:pct">6.8%</span></em></li>
+            <li><span class="sw dot" style="--c:#343434"></span>No recorded armed actor<em><span data-stat="control:control.No recorded armed actor.sites:int">2,144</span> · <span data-stat="control:control.No recorded armed actor.pct:pct">61.8%</span></em></li>
+          </ul>
+          <p class="source-note">Source: IPIS mine-site visits, latest visit per site (2009–2026). Mining police and ANR counted as state bodies.</p>
+          <p>“No recorded armed actor” means only that none was recorded on that visit. It does not mean that no armed actor was present.</p>
+          <p class="hint">Hover over a site for its recorded actors, practices and the year it was last observed. Many records are several years old.</p>
+        </div></div>
+
+        <div class="step"><div class="card">
+          <p class="step-title">Control through revenue</p>
+          <p class="lede">Control around extraction does not always take the form of territorial occupation.</p>
+          <p>At hundreds of mine sites, armed actors and interfering state forces are recorded not simply as being present, but as extracting value from the mining economy itself.</p>
+          <div class="behaviour-bars" id="fracture-behaviours" aria-label="Share of mine sites where each practice is recorded"></div>
+          <p class="any-six">Any of the six: <strong><span data-stat="control:any_of_six.pct:pct">28.2%</span></strong> of sites</p>
+          <p class="hint">Share of all <span data-stat="fracture:mines.retained:int">3,469</span> sites. One site can have several practices, so the shares overlap and do not add up.</p>
+          <p>Mineral taxation is recorded far more often than roadblocks, pit ownership or forced labour. Of the <span data-stat="control:taxation.taxed_sites:int">872</span> sites where it is recorded, state forces are recorded taxing at <span data-stat="control:taxation.state_taxing_sites:int">528</span> and non-state armed groups at <span data-stat="control:taxation.nonstate_taxing_sites:int">411</span>; at <span data-stat="control:taxation.both:int">67</span> sites, both.</p>
+          <p>Sovereignty here can operate through the power to extract revenue.</p>
+        </div></div>
+
+        <div class="step"><div class="card">
+          <p class="step-title">The Fracture</p>
+          <p class="lede">Mineral wealth does not produce one extractive condition.</p>
+          <p>Copper and cobalt can be embedded in capital-intensive industrial systems. Gold can move through much more portable, fragmented and locally captured networks. 3T minerals occupy another geography again.</p>
+          <p>The importance of a mineral to the global economy therefore does not by itself explain the instability surrounding its extraction.</p>
+          <p>What matters may also be the particular extractive regime it produces: its material value, infrastructure, portability, circulation and capacity for capture.</p>
+          <p class="more"><a href="methods.html#fracture">How this map was made →</a></p>
+        </div></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-foot">
+    <a class="methods-cta" href="methods.html">How this was made</a>
+    <p>Sources, analytical decisions and limitations for each map.</p>
+    <p class="small">The Geographies of Extraction · GIS for Design Practices, Columbia GSAPP, Fall 2026</p>
+  </footer>
+
+  <!-- Libraries (loaded from the web; nothing to install) -->
+  <script src="https://unpkg.com/d3@7.9.0/dist/d3.min.js"></script>
+  <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+  <!-- The atlas -->
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/unequal.js"></script>
+  <script src="js/scars.js"></script>
+  <script src="js/interlude.js"></script>
+  <script src="js/imprint.js"></script>
+  <script src="js/fracture.js"></script>
+</body>
+</html>

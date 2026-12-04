@@ -1,0 +1,66 @@
+{
+  "id": "rubaya-bibatama",
+  "name": "Rubaya – Bibatama",
+  "ipis_mine": "D2 Bibatama",
+  "longitude": 28.8889,
+  "latitude": -1.5782,
+  "province": "Nord-Kivu",
+  "territoire": "Masisi",
+  "mineral_group": "t3",
+  "mineral_label": "3T",
+  "ipis_category": "3T",
+  "hex_regime": "Gold + 3T",
+  "hex_acled_events_2021_2026": 1723,
+  "transformation": "Terraced farmland → coltan scars",
+  "anchor": true,
+  "anchor_order": 2,
+  "camera": {
+    "center_approx": [
+      28.8796,
+      -1.5668
+    ],
+    "eye_alt_ft": 19685,
+    "panned": true
+  },
+  "crop": null,
+  "dates": [
+    "2010-06-25",
+    "2025-03-13"
+  ],
+  "images": [
+    {
+      "date": "2010-06-25",
+      "credit": "Imagery © Google Earth / Maxar Technologies",
+      "provider": "Maxar Technologies",
+      "source_file": "datasets/map 2 - the scar/imagery/Rubaya-Bibatama_2010-06-25.jpg",
+      "source_px": [
+        3840,
+        2160
+      ],
+      "web": "assets/scars/sites/rubaya-bibatama/web/2010-06-25.jpg",
+      "web_px": [
+        2560,
+        1440
+      ],
+      "thumb": "assets/scars/sites/rubaya-bibatama/thumb/2010-06-25.jpg",
+      "note": "Terraced farmland, no large mining scars"
+    },
+    {
+      "date": "2025-03-13",
+      "credit": "Imagery © Google Earth / Airbus",
+      "provider": "Airbus",
+      "source_file": "datasets/map 2 - the scar/imagery/Rubaya-Bibatama_2025-03-13.jpg",
+      "source_px": [
+        3840,
+        2160
+      ],
+      "web": "assets/scars/sites/rubaya-bibatama/web/2025-03-13.jpg",
+      "web_px": [
+        2560,
+        1440
+      ],
+      "thumb": "assets/scars/sites/rubaya-bibatama/thumb/2025-03-13.jpg",
+      "note": "Coltan scars spread down the slopes"
+    }
+  ]
+}

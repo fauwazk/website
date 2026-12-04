@@ -1,0 +1,369 @@
+{
+  "chapter": "The Scars",
+  "generated": "2026-12-04",
+  "source": "Google Earth Pro historical imagery, saved with File > Save > Save Image at 3840x2160. Title, legend, scale and compass switched off; Google Earth logo and imagery credit kept in the image.",
+  "colour_correction": "none",
+  "web_derivatives": "2560 px wide (viewer) and 640 px wide (atlas thumbnails), JPEG, Lanczos resampling; originals untouched",
+  "excluded": [
+    {
+      "file": "datasets/map 2 - the scar/imagery/Kolwezi_1985-12-30.jpg",
+      "reason": "Wide test capture with different framing from the Mutoshi sequence; superseded by Kolwezi-Mutoshi_1985-12-30.jpg"
+    }
+  ],
+  "sites": [
+    {
+      "id": "kolwezi-kamilombe",
+      "name": "Kolwezi – Kamilombe",
+      "ipis_mine": "Kamilombe",
+      "longitude": 25.40688,
+      "latitude": -10.74263,
+      "province": "Lualaba",
+      "territoire": "Kolwezi",
+      "mineral_group": "cuco",
+      "mineral_label": "Copper / cobalt",
+      "ipis_category": "Copper / cobalt",
+      "hex_regime": "Copper/cobalt only",
+      "hex_acled_events_2021_2026": 0,
+      "transformation": "Worker housing → open pits",
+      "anchor": true,
+      "anchor_order": 1,
+      "camera": {
+        "center": [
+          25.395,
+          -10.745
+        ],
+        "eye_alt_ft": 22966,
+        "panned": false
+      },
+      "crop": null,
+      "dates": [
+        "2004-09-10",
+        "2022-10-02"
+      ],
+      "images": [
+        {
+          "date": "2004-09-10",
+          "credit": "Imagery © Google Earth / Maxar Technologies",
+          "provider": "Maxar Technologies",
+          "source_file": "datasets/map 2 - the scar/imagery/Kolwezi-Kamilombe_2004-09-10.jpg",
+          "source_px": [
+            3840,
+            2160
+          ],
+          "web": "assets/scars/sites/kolwezi-kamilombe/web/2004-09-10.jpg",
+          "web_px": [
+            2560,
+            1440
+          ],
+          "thumb": "assets/scars/sites/kolwezi-kamilombe/thumb/2004-09-10.jpg",
+          "note": "Flooded pits; worker-housing grid in centre"
+        },
+        {
+          "date": "2022-10-02",
+          "credit": "Imagery © Google Earth / Maxar Technologies",
+          "provider": "Maxar Technologies",
+          "source_file": "datasets/map 2 - the scar/imagery/Kolwezi-Kamilombe_2022-10-02.jpg",
+          "source_px": [
+            3840,
+            2160
+          ],
+          "web": "assets/scars/sites/kolwezi-kamilombe/web/2022-10-02.jpg",
+          "web_px": [
+            2560,
+            1440
+          ],
+          "thumb": "assets/scars/sites/kolwezi-kamilombe/thumb/2022-10-02.jpg",
+          "note": "Housing grid replaced by open pits; processing plant at right"
+        }
+      ]
+    },
+    {
+      "id": "rubaya-bibatama",
+      "name": "Rubaya – Bibatama",
+      "ipis_mine": "D2 Bibatama",
+      "longitude": 28.8889,
+      "latitude": -1.5782,
+      "province": "Nord-Kivu",
+      "territoire": "Masisi",
+      "mineral_group": "t3",
+      "mineral_label": "3T",
+      "ipis_category": "3T",
+      "hex_regime": "Gold + 3T",
+      "hex_acled_events_2021_2026": 1723,
+      "transformation": "Terraced farmland → coltan scars",
+      "anchor": true,
+      "anchor_order": 2,
+      "camera": {
+        "center_approx": [
+          28.8796,
+          -1.5668
+        ],
+        "eye_alt_ft": 19685,
+        "panned": true
+      },
+      "crop": null,
+      "dates": [
+        "2010-06-25",
+        "2025-03-13"
+      ],
+      "images": [
+        {
+          "date": "2010-06-25",
+          "credit": "Imagery © Google Earth / Maxar Technologies",
+          "provider": "Maxar Technologies",
+          "source_file": "datasets/map 2 - the scar/imagery/Rubaya-Bibatama_2010-06-25.jpg",
+          "source_px": [
+            3840,
+            2160
+          ],
+          "web": "assets/scars/sites/rubaya-bibatama/web/2010-06-25.jpg",
+          "web_px": [
+            2560,
+            1440
+          ],
+          "thumb": "assets/scars/sites/rubaya-bibatama/thumb/2010-06-25.jpg",
+          "note": "Terraced farmland, no large mining scars"
+        },
+        {
+          "date": "2025-03-13",
+          "credit": "Imagery © Google Earth / Airbus",
+          "provider": "Airbus",
+          "source_file": "datasets/map 2 - the scar/imagery/Rubaya-Bibatama_2025-03-13.jpg",
+          "source_px": [
+            3840,
+            2160
+          ],
+          "web": "assets/scars/sites/rubaya-bibatama/web/2025-03-13.jpg",
+          "web_px": [
+            2560,
+            1440
+          ],
+          "thumb": "assets/scars/sites/rubaya-bibatama/thumb/2025-03-13.jpg",
+          "note": "Coltan scars spread down the slopes"
+        }
+      ]
+    },
+    {
+      "id": "fizi-angote",
+      "name": "Fizi – Angote",
+      "ipis_mine": "Angote",
+      "longitude": 28.87452,
+      "latitude": -4.15356,
+      "province": "Sud-Kivu",
+      "territoire": "Fizi",
+      "mineral_group": "gold",
+      "mineral_label": "Gold",
+      "ipis_category": "Gold",
+      "hex_regime": "Gold only",
+      "hex_acled_events_2021_2026": 620,
+      "transformation": "River valleys → expanding alluvial gold workings",
+      "anchor": true,
+      "anchor_order": 3,
+      "camera": {
+        "center": [
+          28.87,
+          -4.16
+        ],
+        "eye_alt_ft": 16404,
+        "panned": false
+      },
+      "crop": null,
+      "dates": [
+        "2014-07-08",
+        "2026-06-27"
+      ],
+      "images": [
+        {
+          "date": "2014-07-08",
+          "credit": "Imagery © Google Earth / Maxar Technologies",
+          "provider": "Maxar Technologies",
+          "source_file": "datasets/map 2 - the scar/imagery/Fizi-Angote-gold_2014-07-08.jpg",
+          "source_px": [
+            3840,
+            2160
+          ],
+          "web": "assets/scars/sites/fizi-angote/web/2014-07-08.jpg",
+          "web_px": [
+            2560,
+            1440
+          ],
+          "thumb": "assets/scars/sites/fizi-angote/thumb/2014-07-08.jpg",
+          "note": "Hazy scene; smaller alluvial scars along streams"
+        },
+        {
+          "date": "2026-06-27",
+          "credit": "Imagery © Google Earth / Airbus",
+          "provider": "Airbus",
+          "source_file": "datasets/map 2 - the scar/imagery/Fizi-Angote-gold_2026-06-27.jpg",
+          "source_px": [
+            3840,
+            2160
+          ],
+          "web": "assets/scars/sites/fizi-angote/web/2026-06-27.jpg",
+          "web_px": [
+            2560,
+            1440
+          ],
+          "thumb": "assets/scars/sites/fizi-angote/thumb/2026-06-27.jpg",
+          "note": "Alluvial scars greatly expanded along the valleys"
+        }
+      ]
+    },
+    {
+      "id": "camp-tembo",
+      "name": "Camp Tembo",
+      "ipis_mine": "Camp Tembo",
+      "longitude": 26.87881,
+      "latitude": -2.95499,
+      "province": "Maniema",
+      "territoire": "Pangi",
+      "mineral_group": "t3",
+      "mineral_label": "3T",
+      "ipis_category": "3T",
+      "hex_regime": "3T only",
+      "hex_acled_events_2021_2026": 1,
+      "transformation": "Rainforest → expanding but contained clearing",
+      "anchor": true,
+      "anchor_order": 4,
+      "camera": {
+        "center_approx": [
+          26.8815,
+          -2.9611
+        ],
+        "eye_alt_ft": 9843,
+        "panned": true
+      },
+      "crop": null,
+      "dates": [
+        "2018-09-20",
+        "2025-03-03"
+      ],
+      "images": [
+        {
+          "date": "2018-09-20",
+          "credit": "Imagery © Google Earth / Maxar Technologies",
+          "provider": "Maxar Technologies",
+          "source_file": "datasets/map 2 - the scar/imagery/CampTembo-3T_2018-09-20.jpg",
+          "source_px": [
+            3840,
+            2160
+          ],
+          "web": "assets/scars/sites/camp-tembo/web/2018-09-20.jpg",
+          "web_px": [
+            2560,
+            1440
+          ],
+          "thumb": "assets/scars/sites/camp-tembo/thumb/2018-09-20.jpg",
+          "note": "Tiny clearing in closed rainforest"
+        },
+        {
+          "date": "2025-03-03",
+          "credit": "Imagery © Google Earth / Airbus",
+          "provider": "Airbus",
+          "source_file": "datasets/map 2 - the scar/imagery/CampTembo-3T_2025-03-03.jpg",
+          "source_px": [
+            3840,
+            2160
+          ],
+          "web": "assets/scars/sites/camp-tembo/web/2025-03-03.jpg",
+          "web_px": [
+            2560,
+            1440
+          ],
+          "thumb": "assets/scars/sites/camp-tembo/thumb/2025-03-03.jpg",
+          "note": "Larger clearing with patchy regrowth"
+        }
+      ]
+    },
+    {
+      "id": "kolwezi-mutoshi",
+      "name": "Kolwezi – Mutoshi",
+      "ipis_mine": "Mutoshi",
+      "longitude": 25.53352,
+      "latitude": -10.68675,
+      "province": "Lualaba",
+      "territoire": "Ville de Kolwezi",
+      "mineral_group": "cuco",
+      "mineral_label": "Copper / cobalt",
+      "ipis_category": "Copper / cobalt",
+      "hex_regime": "Gold + copper/cobalt",
+      "hex_acled_events_2021_2026": 12,
+      "transformation": "Active pit → flooded pit → encircled by settlement and new industry (deep-time example)",
+      "anchor": false,
+      "anchor_order": null,
+      "camera": {
+        "center": [
+          25.533,
+          -10.688
+        ],
+        "eye_alt_ft": 29528,
+        "panned": false
+      },
+      "crop": {
+        "x0": 0,
+        "y0": 0,
+        "x1": 3760,
+        "y1": 2160,
+        "reason": "Removes an 80 px strip of different-date imagery on the right edge of the 2022 image; the identical crop is applied to all three dates, so they stay spatially comparable; the bottom-left credit is untouched"
+      },
+      "dates": [
+        "1985-12-30",
+        "2009-07-06",
+        "2022-10-02"
+      ],
+      "images": [
+        {
+          "date": "1985-12-30",
+          "credit": "Imagery © Google Earth / Landsat / Copernicus",
+          "provider": "Landsat / Copernicus",
+          "source_file": "datasets/map 2 - the scar/imagery/Kolwezi-Mutoshi_1985-12-30.jpg",
+          "source_px": [
+            3840,
+            2160
+          ],
+          "web": "assets/scars/sites/kolwezi-mutoshi/web/1985-12-30.jpg",
+          "web_px": [
+            2560,
+            1471
+          ],
+          "thumb": "assets/scars/sites/kolwezi-mutoshi/thumb/1985-12-30.jpg",
+          "note": "Coarse Landsat (about 30 m); pit dry and actively mined; faint cloud-edge outlines belong to the source mosaic"
+        },
+        {
+          "date": "2009-07-06",
+          "credit": "Imagery © Google Earth / Maxar Technologies",
+          "provider": "Maxar Technologies",
+          "source_file": "datasets/map 2 - the scar/imagery/Kolwezi-Mutoshi_2009-07-06.jpg",
+          "source_px": [
+            3840,
+            2160
+          ],
+          "web": "assets/scars/sites/kolwezi-mutoshi/web/2009-07-06.jpg",
+          "web_px": [
+            2560,
+            1471
+          ],
+          "thumb": "assets/scars/sites/kolwezi-mutoshi/thumb/2009-07-06.jpg",
+          "note": "Pit flooded; settlement mostly to the south-west"
+        },
+        {
+          "date": "2022-10-02",
+          "credit": "Imagery © Google Earth / Maxar Technologies",
+          "provider": "Maxar Technologies",
+          "source_file": "datasets/map 2 - the scar/imagery/Kolwezi-Mutoshi_2022-10-02.jpg",
+          "source_px": [
+            3840,
+            2160
+          ],
+          "web": "assets/scars/sites/kolwezi-mutoshi/web/2022-10-02.jpg",
+          "web_px": [
+            2560,
+            1471
+          ],
+          "thumb": "assets/scars/sites/kolwezi-mutoshi/thumb/2022-10-02.jpg",
+          "note": "Settlement surrounds the pit; new industrial compound at top right"
+        }
+      ]
+    }
+  ]
+}

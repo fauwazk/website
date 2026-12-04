@@ -1,0 +1,291 @@
+{
+ "generated": "2026-12-04",
+ "source_gdb": "ResourceCurse_03_DRCMineralSites.gdb (read only)",
+ "mines": {
+  "visits": 7419,
+  "retained": 3469,
+  "removed": 3950,
+  "duplicate_groups": 1616,
+  "layer_rows": 3469,
+  "gold": 2234,
+  "t3": 1124,
+  "cuco": 163,
+  "gold_and_t3": 128,
+  "gold_and_cuco": 4,
+  "t3_and_cuco": 0,
+  "none_of_three": 80,
+  "web_categories": {
+   "Gold": 2102,
+   "3T": 996,
+   "Gold + 3T": 128,
+   "Other": 80,
+   "Copper / cobalt": 163
+  },
+  "gis_MineralGrp_vs_flags": {
+   "Gold | gold": 2102,
+   "Copper / cobalt | 3T": 996,
+   "Copper / cobalt | gold+3T": 128,
+   "Other | none": 80,
+   "3T | cuco": 159,
+   "Gold + 3T | gold+cuco": 4
+  }
+ },
+ "hexes": {
+  "n": 1039,
+  "area_km2": 2500,
+  "events_total": 18218,
+  "acled_count_matches_conflict_log": true,
+  "classes": {
+   "0": 727,
+   "1": 179,
+   "2": 77,
+   "3": 34,
+   "4": 22
+  },
+  "all": {
+   "n": 1039,
+   "mean": 17.53,
+   "median": 0,
+   "min": 0,
+   "max": 1723,
+   "high29": 56,
+   "high29_pct": 5.4,
+   "ext182": 22,
+   "ext182_pct": 2.1
+  }
+ },
+ "regimes": [
+  {
+   "key": "gold_3t",
+   "label": "Gold + 3T",
+   "n": 65,
+   "mean": 94.54,
+   "median": 5,
+   "min": 0,
+   "max": 1723,
+   "high29": 23,
+   "high29_pct": 35.4,
+   "ext182": 8,
+   "ext182_pct": 12.3
+  },
+  {
+   "key": "gold",
+   "label": "Gold only",
+   "n": 65,
+   "mean": 95.31,
+   "median": 5,
+   "min": 0,
+   "max": 987,
+   "high29": 16,
+   "high29_pct": 24.6,
+   "ext182": 8,
+   "ext182_pct": 12.3
+  },
+  {
+   "key": "t3",
+   "label": "3T only",
+   "n": 28,
+   "mean": 1.89,
+   "median": 1.0,
+   "min": 0,
+   "max": 9,
+   "high29": 0,
+   "high29_pct": 0.0,
+   "ext182": 0,
+   "ext182_pct": 0.0
+  },
+  {
+   "key": "cuco",
+   "label": "Copper/cobalt only",
+   "n": 17,
+   "mean": 2.18,
+   "median": 0,
+   "min": 0,
+   "max": 21,
+   "high29": 0,
+   "high29_pct": 0.0,
+   "ext182": 0,
+   "ext182_pct": 0.0
+  },
+  {
+   "key": "gold_cuco",
+   "label": "Gold + copper/cobalt",
+   "n": 3,
+   "mean": 19.33,
+   "median": 12,
+   "min": 4,
+   "max": 42,
+   "high29": 1,
+   "high29_pct": 33.3,
+   "ext182": 0,
+   "ext182_pct": 0.0
+  },
+  {
+   "key": "gold_3t_cuco",
+   "label": "Gold + 3T + copper/cobalt",
+   "n": 2,
+   "mean": 211.0,
+   "median": 211.0,
+   "min": 13,
+   "max": 409,
+   "high29": 1,
+   "high29_pct": 50.0,
+   "ext182": 1,
+   "ext182_pct": 50.0
+  },
+  {
+   "key": "t3_cuco",
+   "label": "3T + copper/cobalt",
+   "n": 0
+  },
+  {
+   "key": "other",
+   "label": "Other minerals",
+   "n": 4,
+   "mean": 4.25,
+   "median": 3.5,
+   "min": 0,
+   "max": 10,
+   "high29": 0,
+   "high29_pct": 0.0,
+   "ext182": 0,
+   "ext182_pct": 0.0
+  },
+  {
+   "key": "none",
+   "label": "No mapped mine",
+   "n": 855,
+   "mean": 6.19,
+   "median": 0,
+   "min": 0,
+   "max": 1471,
+   "high29": 15,
+   "high29_pct": 1.8,
+   "ext182": 5,
+   "ext182_pct": 0.6
+  }
+ ],
+ "regimes_as_labelled_in_gis": [
+  {
+   "label": "3T only",
+   "n": 17,
+   "mean": 2.18,
+   "median": 0,
+   "min": 0,
+   "max": 21,
+   "high29": 0,
+   "high29_pct": 0.0,
+   "ext182": 0,
+   "ext182_pct": 0.0
+  },
+  {
+   "label": "Copper/cobalt only",
+   "n": 32,
+   "mean": 55.69,
+   "median": 1.0,
+   "min": 0,
+   "max": 1723,
+   "high29": 1,
+   "high29_pct": 3.1,
+   "ext182": 1,
+   "ext182_pct": 3.1
+  },
+  {
+   "label": "Gold + copper/cobalt",
+   "n": 63,
+   "mean": 76.79,
+   "median": 7,
+   "min": 0,
+   "max": 745,
+   "high29": 23,
+   "high29_pct": 36.5,
+   "ext182": 8,
+   "ext182_pct": 12.7
+  },
+  {
+   "label": "Gold only",
+   "n": 68,
+   "mean": 91.96,
+   "median": 5.5,
+   "min": 0,
+   "max": 987,
+   "high29": 17,
+   "high29_pct": 25.0,
+   "ext182": 8,
+   "ext182_pct": 11.8
+  },
+  {
+   "label": "No mapped mine",
+   "n": 855,
+   "mean": 6.19,
+   "median": 0,
+   "min": 0,
+   "max": 1471,
+   "high29": 15,
+   "high29_pct": 1.8,
+   "ext182": 5,
+   "ext182_pct": 0.6
+  },
+  {
+   "label": "Other minerals",
+   "n": 4,
+   "mean": 4.25,
+   "median": 3.5,
+   "min": 0,
+   "max": 10,
+   "high29": 0,
+   "high29_pct": 0.0,
+   "ext182": 0,
+   "ext182_pct": 0.0
+  }
+ ],
+ "label_to_true": {
+  "No mapped mine -> No mapped mine": 855,
+  "3T only -> Copper/cobalt only": 17,
+  "Gold only -> Gold + copper/cobalt": 3,
+  "Copper/cobalt only -> 3T only": 28,
+  "Gold + copper/cobalt -> Gold + 3T": 61,
+  "Gold only -> Gold only": 65,
+  "Other minerals -> Other minerals": 4,
+  "Copper/cobalt only -> Gold + 3T": 4,
+  "Gold + copper/cobalt -> Gold + 3T + copper/cobalt": 2
+ },
+ "zone50": {
+  "inside": {
+   "n": 335,
+   "mean": 51.93,
+   "median": 1,
+   "min": 0,
+   "max": 1723,
+   "high29": 52,
+   "high29_pct": 15.5,
+   "ext182": 22,
+   "ext182_pct": 6.6
+  },
+  "outside": {
+   "n": 704,
+   "mean": 1.16,
+   "median": 0.0,
+   "min": 0,
+   "max": 181,
+   "high29": 4,
+   "high29_pct": 0.6,
+   "ext182": 0,
+   "ext182_pct": 0.0
+  }
+ },
+ "extreme": {
+  "n": 22,
+  "in_zone": 22,
+  "gold": 17,
+  "t3": 9,
+  "cuco": 1,
+  "no_mine_in_hex": 5,
+  "regimes": {
+   "Gold only": 8,
+   "Gold + 3T": 8,
+   "No mapped mine": 5,
+   "Gold + 3T + copper/cobalt": 1
+  }
+ }
+}

@@ -1,0 +1,70 @@
+{
+  "counts": {
+    "total": {
+      "Copper / cobalt": 91,
+      "Diamond": 30,
+      "Gold": 132,
+      "Industrial / other": 92,
+      "Other metals": 263,
+      "Tin / tantalum / tungsten (3T)": 40,
+      "Uranium": 3
+    },
+    "25": {
+      "Copper / cobalt": 51,
+      "Diamond": 4,
+      "Gold": 21,
+      "Industrial / other": 8,
+      "Other metals": 24,
+      "Tin / tantalum / tungsten (3T)": 1,
+      "Uranium": 1
+    },
+    "50": {
+      "Copper / cobalt": 60,
+      "Diamond": 4,
+      "Gold": 26,
+      "Industrial / other": 14,
+      "Other metals": 71,
+      "Tin / tantalum / tungsten (3T)": 3,
+      "Uranium": 1
+    },
+    "100": {
+      "Copper / cobalt": 65,
+      "Diamond": 6,
+      "Gold": 36,
+      "Industrial / other": 33,
+      "Other metals": 98,
+      "Tin / tantalum / tungsten (3T)": 8,
+      "Uranium": 1
+    }
+  },
+  "percent_of_study_region": {
+    "25": {
+      "Copper / cobalt": 56.0,
+      "Diamond": 13.3,
+      "Gold": 15.9,
+      "Industrial / other": 8.7,
+      "Other metals": 9.1,
+      "Tin / tantalum / tungsten (3T)": 2.5,
+      "Uranium": 33.3
+    },
+    "50": {
+      "Copper / cobalt": 65.9,
+      "Diamond": 13.3,
+      "Gold": 19.7,
+      "Industrial / other": 15.2,
+      "Other metals": 27.0,
+      "Tin / tantalum / tungsten (3T)": 7.5,
+      "Uranium": 33.3
+    },
+    "100": {
+      "Copper / cobalt": 71.4,
+      "Diamond": 20.0,
+      "Gold": 27.3,
+      "Industrial / other": 35.9,
+      "Other metals": 37.3,
+      "Tin / tantalum / tungsten (3T)": 20.0,
+      "Uranium": 33.3
+    }
+  },
+  "note": "Deposits (USGS, all commodities) inside each rail buffer vs. inside the dissolved 1933 study region. From ArcGIS Summarize Within tables."
+}

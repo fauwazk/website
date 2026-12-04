@@ -1,0 +1,66 @@
+{
+  "id": "camp-tembo",
+  "name": "Camp Tembo",
+  "ipis_mine": "Camp Tembo",
+  "longitude": 26.87881,
+  "latitude": -2.95499,
+  "province": "Maniema",
+  "territoire": "Pangi",
+  "mineral_group": "t3",
+  "mineral_label": "3T",
+  "ipis_category": "3T",
+  "hex_regime": "3T only",
+  "hex_acled_events_2021_2026": 1,
+  "transformation": "Rainforest → expanding but contained clearing",
+  "anchor": true,
+  "anchor_order": 4,
+  "camera": {
+    "center_approx": [
+      26.8815,
+      -2.9611
+    ],
+    "eye_alt_ft": 9843,
+    "panned": true
+  },
+  "crop": null,
+  "dates": [
+    "2018-09-20",
+    "2025-03-03"
+  ],
+  "images": [
+    {
+      "date": "2018-09-20",
+      "credit": "Imagery © Google Earth / Maxar Technologies",
+      "provider": "Maxar Technologies",
+      "source_file": "datasets/map 2 - the scar/imagery/CampTembo-3T_2018-09-20.jpg",
+      "source_px": [
+        3840,
+        2160
+      ],
+      "web": "assets/scars/sites/camp-tembo/web/2018-09-20.jpg",
+      "web_px": [
+        2560,
+        1440
+      ],
+      "thumb": "assets/scars/sites/camp-tembo/thumb/2018-09-20.jpg",
+      "note": "Tiny clearing in closed rainforest"
+    },
+    {
+      "date": "2025-03-03",
+      "credit": "Imagery © Google Earth / Airbus",
+      "provider": "Airbus",
+      "source_file": "datasets/map 2 - the scar/imagery/CampTembo-3T_2025-03-03.jpg",
+      "source_px": [
+        3840,
+        2160
+      ],
+      "web": "assets/scars/sites/camp-tembo/web/2025-03-03.jpg",
+      "web_px": [
+        2560,
+        1440
+      ],
+      "thumb": "assets/scars/sites/camp-tembo/thumb/2025-03-03.jpg",
+      "note": "Larger clearing with patchy regrowth"
+    }
+  ]
+}

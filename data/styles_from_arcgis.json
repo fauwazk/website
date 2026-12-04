@@ -1,0 +1,1061 @@
+{
+  "countries_base": {
+    "arcgis_layer": "Countries_base",
+    "map": "map1",
+    "visible_in_arcgis": false,
+    "layer_transparency_pct": 75,
+    "renderer": "SimpleRenderer",
+    "symbol": {
+      "stroke": {
+        "hex": "#b2b2b2",
+        "alpha": 1.0
+      },
+      "stroke_width_pt": 0.25,
+      "fill": {
+        "hex": "#828282",
+        "alpha": 0.0
+      }
+    }
+  },
+  "countries_unequal": {
+    "arcgis_layer": "Countries_unequal",
+    "map": "map1",
+    "visible_in_arcgis": true,
+    "layer_transparency_pct": 50,
+    "renderer": "SimpleRenderer",
+    "symbol": {
+      "stroke": {
+        "hex": "#3a3a3a",
+        "alpha": 1.0
+      },
+      "stroke_width_pt": 0.25,
+      "fill": {
+        "hex": "#171717",
+        "alpha": 1.0
+      }
+    }
+  },
+  "countries_unequal_colour": {
+    "arcgis_layer": "Countries_unequal_colour",
+    "map": "map1",
+    "visible_in_arcgis": true,
+    "layer_transparency_pct": 25,
+    "renderer": "ClassBreaksRenderer",
+    "field": "Analytical_Index_PctGDP",
+    "method": "Manual",
+    "min": 0.033,
+    "breaks": [
+      {
+        "upper": 0.25,
+        "label": "0.03 - 0.25",
+        "stroke": {
+          "hex": "#4a4a4a",
+          "alpha": 1.0
+        },
+        "stroke_width_pt": 0.25,
+        "fill": {
+          "hex": "#2a2a2a",
+          "alpha": 1.0
+        }
+      },
+      {
+        "upper": 1,
+        "label": "0.26 - 1.00",
+        "stroke": {
+          "hex": "#5c5c5c",
+          "alpha": 1.0
+        },
+        "stroke_width_pt": 0.25,
+        "fill": {
+          "hex": "#4a4a4a",
+          "alpha": 1.0
+        }
+      },
+      {
+        "upper": 5,
+        "label": "1.01 - 5.00",
+        "stroke": {
+          "hex": "#969696",
+          "alpha": 1.0
+        },
+        "stroke_width_pt": 0.25,
+        "fill": {
+          "hex": "#aaaaaa",
+          "alpha": 1.0
+        }
+      },
+      {
+        "upper": 15,
+        "label": "5.01 - 15.00",
+        "stroke": {
+          "hex": "#6e6e6e",
+          "alpha": 1.0
+        },
+        "stroke_width_pt": 0.25,
+        "fill": {
+          "hex": "#a6a6a6",
+          "alpha": 1.0
+        }
+      },
+      {
+        "upper": 42.115,
+        "label": "15.01 - 42.12",
+        "stroke": {
+          "hex": "#b8b8b8",
+          "alpha": 1.0
+        },
+        "stroke_width_pt": 0.25,
+        "fill": {
+          "hex": "#ffffff",
+          "alpha": 1.0
+        }
+      }
+    ],
+    "no_data": {
+      "stroke": {
+        "hex": "#6e6e6e",
+        "alpha": 1.0
+      },
+      "stroke_width_pt": 0.7,
+      "fill": {
+        "hex": "#828282",
+        "alpha": 1.0
+      }
+    }
+  },
+  "_maps": {
+    "map1": {
+      "name": "Map",
+      "spatial_reference": 54035,
+      "background": {
+        "hex": "#000000",
+        "alpha": 1.0
+      }
+    },
+    "map3": {
+      "name": "Map",
+      "spatial_reference": 4326,
+      "background": {
+        "hex": "#000000",
+        "alpha": 1.0
+      }
+    }
+  },
+  "world_cartogram": {
+    "arcgis_layer": "World_Cartogram",
+    "map": "map1",
+    "visible_in_arcgis": false,
+    "layer_transparency_pct": 0,
+    "renderer": "SimpleRenderer",
+    "symbol": {
+      "stroke": {
+        "hex": "#3a3a3a",
+        "alpha": 1.0
+      },
+      "stroke_width_pt": 0.25,
+      "fill": {
+        "hex": "#171717",
+        "alpha": 1.0
+      }
+    }
+  },
+  "world_cartogram_colour": {
+    "arcgis_layer": "World_Cartogram_colour",
+    "map": "map1",
+    "visible_in_arcgis": false,
+    "layer_transparency_pct": 0,
+    "renderer": "ClassBreaksRenderer",
+    "field": "Analytical_Index_PctGDP",
+    "method": "Manual",
+    "min": 0.033,
+    "breaks": [
+      {
+        "upper": 0.25,
+        "label": "0.03 - 0.25",
+        "stroke": {
+          "hex": "#4a4a4a",
+          "alpha": 1.0
+        },
+        "stroke_width_pt": 0.25,
+        "fill": {
+          "hex": "#2a2a2a",
+          "alpha": 1.0
+        }
+      },
+      {
+        "upper": 1,
+        "label": "0.26 - 1.00",
+        "stroke": {
+          "hex": "#5c5c5c",
+          "alpha": 1.0
+        },
+        "stroke_width_pt": 0.25,
+        "fill": {
+          "hex": "#4a4a4a",
+          "alpha": 1.0
+        }
+      },
+      {
+        "upper": 5,
+        "label": "1.01 - 5.00",
+        "stroke": {
+          "hex": "#7d7d7d",
+          "alpha": 1.0
+        },
+        "stroke_width_pt": 0.25,
+        "fill": {
+          "hex": "#707070",
+          "alpha": 1.0
+        }
+      },
+      {
+        "upper": 15,
+        "label": "5.01 - 15.00",
+        "stroke": {
+          "hex": "#969696",
+          "alpha": 1.0
+        },
+        "stroke_width_pt": 0.25,
+        "fill": {
+          "hex": "#aaaaaa",
+          "alpha": 1.0
+        }
+      },
+      {
+        "upper": 42.115,
+        "label": "15.01 - 42.12",
+        "stroke": {
+          "hex": "#b8b8b8",
+          "alpha": 1.0
+        },
+        "stroke_width_pt": 0.25,
+        "fill": {
+          "hex": "#ffffff",
+          "alpha": 1.0
+        }
+      }
+    ],
+    "no_data": {
+      "stroke": {
+        "hex": "#6e6e6e",
+        "alpha": 1.0
+      },
+      "stroke_width_pt": 0.7,
+      "fill": {
+        "hex": "#828282",
+        "alpha": 1.0
+      }
+    }
+  },
+  "dcr": {
+    "arcgis_layer": "DCR",
+    "map": "map1",
+    "visible_in_arcgis": false,
+    "layer_transparency_pct": 0,
+    "renderer": "SimpleRenderer",
+    "symbol": {
+      "stroke": {
+        "hex": "#d95c59",
+        "alpha": 0.0
+      },
+      "stroke_width_pt": 0.7,
+      "fill": {
+        "hex": "#d95c59",
+        "alpha": 1.0
+      }
+    }
+  },
+  "world_extractive_cartogram": {
+    "arcgis_layer": "World_Extractive_Cartogram",
+    "map": "map1",
+    "visible_in_arcgis": false,
+    "layer_transparency_pct": 0,
+    "renderer": "SimpleRenderer",
+    "symbol": {
+      "stroke": {
+        "hex": "#6e6e6e",
+        "alpha": 1.0
+      },
+      "stroke_width_pt": 0.7,
+      "fill": {
+        "hex": "#fcc0d9",
+        "alpha": 1.0
+      }
+    }
+  },
+  "rail_buffer_25km": {
+    "arcgis_layer": "Rail_Buffer_25km",
+    "map": "map3",
+    "visible_in_arcgis": false,
+    "layer_transparency_pct": 75,
+    "renderer": "SimpleRenderer",
+    "symbol": {
+      "stroke": {
+        "hex": "#6e6e6e",
+        "alpha": 1.0
+      },
+      "stroke_width_pt": 1,
+      "fill": {
+        "hex": "#0064ff",
+        "alpha": 0.369
+      }
+    }
+  },
+  "rail_buffer_50km": {
+    "arcgis_layer": "Rail_Buffer_50km",
+    "map": "map3",
+    "visible_in_arcgis": false,
+    "layer_transparency_pct": 75,
+    "renderer": "SimpleRenderer",
+    "symbol": {
+      "stroke": {
+        "hex": "#6e6e6e",
+        "alpha": 1.0
+      },
+      "stroke_width_pt": 1,
+      "fill": {
+        "hex": "#0064ff",
+        "alpha": 0.369
+      }
+    }
+  },
+  "rail_buffer_100km": {
+    "arcgis_layer": "Rail_Buffer_100km",
+    "map": "map3",
+    "visible_in_arcgis": false,
+    "layer_transparency_pct": 75,
+    "renderer": "SimpleRenderer",
+    "symbol": {
+      "stroke": {
+        "hex": "#6e6e6e",
+        "alpha": 1.0
+      },
+      "stroke_width_pt": 1,
+      "fill": {
+        "hex": "#0064ff",
+        "alpha": 0.369
+      }
+    }
+  },
+  "africa_lakes": {
+    "arcgis_layer": "Africa_Lakes",
+    "map": "map3",
+    "visible_in_arcgis": true,
+    "layer_transparency_pct": 0,
+    "renderer": "SimpleRenderer",
+    "symbol": {
+      "fill": {
+        "hex": "#000000",
+        "alpha": 1.0
+      }
+    }
+  },
+  "colonial_boundaries_1933": {
+    "arcgis_layer": "Colonial_Boundaries_1933",
+    "map": "map3",
+    "visible_in_arcgis": true,
+    "layer_transparency_pct": 35,
+    "renderer": "SimpleRenderer",
+    "symbol": {
+      "stroke": {
+        "hex": "#3a3a3a",
+        "alpha": 1.0
+      },
+      "stroke_width_pt": 0.6,
+      "fill": {
+        "hex": "#171717",
+        "alpha": 1.0
+      }
+    }
+  },
+  "belgian_congo_1933": {
+    "arcgis_layer": "Belgian_Congo_1933",
+    "map": "map3",
+    "visible_in_arcgis": true,
+    "layer_transparency_pct": 20,
+    "renderer": "SimpleRenderer",
+    "definition_query": "is_belgian_congo = 1",
+    "symbol": {
+      "stroke": {
+        "hex": "#b8b8b8",
+        "alpha": 1.0
+      },
+      "stroke_width_pt": 0.8999999999999999,
+      "fill": {
+        "hex": "#34302a",
+        "alpha": 1.0
+      }
+    }
+  },
+  "mineral_deposits": {
+    "arcgis_layer": "Mineral_Deposits",
+    "map": "map3",
+    "visible_in_arcgis": true,
+    "layer_transparency_pct": 0,
+    "renderer": "UniqueValueRenderer",
+    "field": "commodity_group",
+    "classes": [
+      {
+        "value": "Copper / cobalt",
+        "label": "Copper / cobalt",
+        "marker_size_pt": 3.5,
+        "stroke": {
+          "hex": "#111111",
+          "alpha": 1.0
+        },
+        "stroke_width_pt": 0.4,
+        "fill": {
+          "hex": "#5e8fbf",
+          "alpha": 1.0
+        }
+      },
+      {
+        "value": "Diamond",
+        "label": "Diamond",
+        "marker_size_pt": 3.5,
+        "stroke": {
+          "hex": "#111111",
+          "alpha": 1.0
+        },
+        "stroke_width_pt": 0.4,
+        "fill": {
+          "hex": "#b8b8b8",
+          "alpha": 1.0
+        }
+      },
+      {
+        "value": "Gold",
+        "label": "Gold",
+        "marker_size_pt": 3.5,
+        "stroke": {
+          "hex": "#111111",
+          "alpha": 1.0
+        },
+        "stroke_width_pt": 0.4,
+        "fill": {
+          "hex": "#c8a45d",
+          "alpha": 1.0
+        }
+      },
+      {
+        "value": "Industrial / other",
+        "label": "Industrial / other",
+        "marker_size_pt": 3.5,
+        "stroke": {
+          "hex": "#111111",
+          "alpha": 1.0
+        },
+        "stroke_width_pt": 0.4,
+        "fill": {
+          "hex": "#4f4f4f",
+          "alpha": 1.0
+        }
+      },
+      {
+        "value": "Other metals",
+        "label": "Other metals",
+        "marker_size_pt": 3.5,
+        "stroke": {
+          "hex": "#111111",
+          "alpha": 1.0
+        },
+        "stroke_width_pt": 0.4,
+        "fill": {
+          "hex": "#6f6f6f",
+          "alpha": 1.0
+        }
+      },
+      {
+        "value": "Tin / tantalum / tungsten (3T)",
+        "label": "Tin / tantalum / tungsten (3T)",
+        "marker_size_pt": 3.5,
+        "stroke": {
+          "hex": "#111111",
+          "alpha": 1.0
+        },
+        "stroke_width_pt": 0.4,
+        "fill": {
+          "hex": "#8d8d8d",
+          "alpha": 1.0
+        }
+      },
+      {
+        "value": "Uranium",
+        "label": "Uranium",
+        "marker_size_pt": 3.5,
+        "stroke": {
+          "hex": "#111111",
+          "alpha": 1.0
+        },
+        "stroke_width_pt": 0.4,
+        "fill": {
+          "hex": "#d9d9d9",
+          "alpha": 1.0
+        }
+      }
+    ],
+    "default": {
+      "marker_size_pt": 4,
+      "stroke": {
+        "hex": "#000000",
+        "alpha": 1.0
+      },
+      "stroke_width_pt": 0.7,
+      "fill": {
+        "hex": "#828282",
+        "alpha": 1.0
+      }
+    }
+  },
+  "mineral_facilities_present": {
+    "arcgis_layer": "Mineral_Facilities_Present",
+    "map": "map3",
+    "visible_in_arcgis": false,
+    "layer_transparency_pct": 0,
+    "renderer": "SimpleRenderer",
+    "symbol": {
+      "marker_size_pt": 4,
+      "stroke": {
+        "hex": "#000000",
+        "alpha": 1.0
+      },
+      "stroke_width_pt": 0.7,
+      "fill": {
+        "hex": "#954496",
+        "alpha": 1.0
+      }
+    }
+  },
+  "minerals_studyregion_total": {
+    "arcgis_layer": "Minerals_StudyRegion_Total",
+    "map": "map3",
+    "visible_in_arcgis": false,
+    "layer_transparency_pct": 35,
+    "renderer": "SimpleRenderer",
+    "symbol": {
+      "stroke": {
+        "hex": "#ff0000",
+        "alpha": 1.0
+      },
+      "stroke_width_pt": 1,
+      "fill": {
+        "hex": "#171717",
+        "alpha": 1.0
+      }
+    }
+  },
+  "minerals_within_100km": {
+    "arcgis_layer": "Minerals_Within_100km",
+    "map": "map3",
+    "visible_in_arcgis": false,
+    "layer_transparency_pct": 75,
+    "renderer": "SimpleRenderer",
+    "symbol": {
+      "stroke": {
+        "hex": "#6e6e6e",
+        "alpha": 1.0
+      },
+      "stroke_width_pt": 1,
+      "fill": {
+        "hex": "#0064ff",
+        "alpha": 0.369
+      }
+    }
+  },
+  "minerals_within_25km": {
+    "arcgis_layer": "Minerals_Within_25km",
+    "map": "map3",
+    "visible_in_arcgis": false,
+    "layer_transparency_pct": 75,
+    "renderer": "SimpleRenderer",
+    "symbol": {
+      "stroke": {
+        "hex": "#6e6e6e",
+        "alpha": 1.0
+      },
+      "stroke_width_pt": 1,
+      "fill": {
+        "hex": "#0064ff",
+        "alpha": 0.369
+      }
+    }
+  },
+  "minerals_within_50km": {
+    "arcgis_layer": "Minerals_Within_50km",
+    "map": "map3",
+    "visible_in_arcgis": false,
+    "layer_transparency_pct": 75,
+    "renderer": "SimpleRenderer",
+    "symbol": {
+      "stroke": {
+        "hex": "#6e6e6e",
+        "alpha": 1.0
+      },
+      "stroke_width_pt": 1,
+      "fill": {
+        "hex": "#0064ff",
+        "alpha": 0.369
+      }
+    }
+  },
+  "ports_1933": {
+    "arcgis_layer": "Ports_1933",
+    "map": "map3",
+    "visible_in_arcgis": true,
+    "layer_transparency_pct": 0,
+    "renderer": "UniqueValueRenderer",
+    "field": "category",
+    "classes": [
+      {
+        "value": "estuary",
+        "label": "estuary",
+        "marker_size_pt": 6,
+        "stroke": {
+          "hex": "#111111",
+          "alpha": 1.0
+        },
+        "stroke_width_pt": 0.4,
+        "fill": {
+          "hex": "#f2f2f2",
+          "alpha": 1.0
+        }
+      },
+      {
+        "value": "lake",
+        "label": "lake",
+        "marker_size_pt": 4.5,
+        "stroke": {
+          "hex": "#111111",
+          "alpha": 1.0
+        },
+        "stroke_width_pt": 0.4,
+        "fill": {
+          "hex": "#f2f2f2",
+          "alpha": 1.0
+        }
+      },
+      {
+        "value": "river",
+        "label": "river",
+        "marker_size_pt": 4.5,
+        "stroke": {
+          "hex": "#111111",
+          "alpha": 1.0
+        },
+        "stroke_width_pt": 0.4,
+        "fill": {
+          "hex": "#f2f2f2",
+          "alpha": 1.0
+        }
+      },
+      {
+        "value": "sea",
+        "label": "sea",
+        "marker_size_pt": 6,
+        "stroke": {
+          "hex": "#111111",
+          "alpha": 1.0
+        },
+        "stroke_width_pt": 0.4,
+        "fill": {
+          "hex": "#f2f2f2",
+          "alpha": 1.0
+        }
+      }
+    ],
+    "default": {
+      "marker_size_pt": 4,
+      "stroke": {
+        "hex": "#000000",
+        "alpha": 1.0
+      },
+      "stroke_width_pt": 0.7,
+      "fill": {
+        "hex": "#828282",
+        "alpha": 1.0
+      }
+    }
+  },
+  "railways_constructed_1933": {
+    "arcgis_layer": "Railways_Constructed_1933",
+    "map": "map3",
+    "visible_in_arcgis": false,
+    "layer_transparency_pct": 0,
+    "renderer": "UniqueValueRenderer",
+    "field": "corridor_role",
+    "classes": [
+      {
+        "value": "Congo internal (voie mixte)",
+        "label": "Congo internal (voie mixte)",
+        "stroke": {
+          "hex": "#d95c59",
+          "alpha": 1.0
+        },
+        "stroke_width_pt": 1.2
+      },
+      {
+        "value": "Congo internal (voie nationale)",
+        "label": "Congo internal (voie nationale)",
+        "stroke": {
+          "hex": "#d95c59",
+          "alpha": 1.0
+        },
+        "stroke_width_pt": 1.2
+      },
+      {
+        "value": "Eastern outlet (Lake Tanganyika)",
+        "label": "Eastern outlet (Lake Tanganyika)",
+        "stroke": {
+          "hex": "#b54e4b",
+          "alpha": 1.0
+        },
+        "stroke_width_pt": 1
+      },
+      {
+        "value": "Katanga corridor",
+        "label": "Katanga corridor",
+        "stroke": {
+          "hex": "#d95c59",
+          "alpha": 1.0
+        },
+        "stroke_width_pt": 1.6
+      },
+      {
+        "value": "Katanga corridor (eastern outlet)",
+        "label": "Katanga corridor (eastern outlet)",
+        "stroke": {
+          "hex": "#d95c59",
+          "alpha": 1.0
+        },
+        "stroke_width_pt": 1.6
+      },
+      {
+        "value": "Katanga corridor (southern outlet)",
+        "label": "Katanga corridor (southern outlet)",
+        "stroke": {
+          "hex": "#d95c59",
+          "alpha": 1.0
+        },
+        "stroke_width_pt": 1.6
+      },
+      {
+        "value": "Katanga corridor (western outlet)",
+        "label": "Katanga corridor (western outlet)",
+        "stroke": {
+          "hex": "#d95c59",
+          "alpha": 1.0
+        },
+        "stroke_width_pt": 1.6
+      },
+      {
+        "value": "Northeastern outlet",
+        "label": "Northeastern outlet",
+        "stroke": {
+          "hex": "#b54e4b",
+          "alpha": 1.0
+        },
+        "stroke_width_pt": 1
+      },
+      {
+        "value": "Regional context",
+        "label": "Regional context",
+        "stroke": {
+          "hex": "#713634",
+          "alpha": 1.0
+        },
+        "stroke_width_pt": 0.7
+      },
+      {
+        "value": "Regional context (rival outlet)",
+        "label": "Regional context (rival outlet)",
+        "stroke": {
+          "hex": "#8b4a47",
+          "alpha": 1.0
+        },
+        "stroke_width_pt": 0.8
+      }
+    ],
+    "default": {
+      "stroke": {
+        "hex": "#828282",
+        "alpha": 1.0
+      },
+      "stroke_width_pt": 1
+    }
+  },
+  "railways_analysis_1933": {
+    "arcgis_layer": "Railways_Analysis_1933",
+    "map": "map3",
+    "visible_in_arcgis": true,
+    "layer_transparency_pct": 0,
+    "renderer": "UniqueValueRenderer",
+    "field": "corridor_role",
+    "classes": [
+      {
+        "value": "Congo internal (voie mixte)",
+        "label": "Congo internal (voie mixte)",
+        "stroke": {
+          "hex": "#d95c59",
+          "alpha": 1.0
+        },
+        "stroke_width_pt": 1.2
+      },
+      {
+        "value": "Congo internal (voie nationale)",
+        "label": "Congo internal (voie nationale)",
+        "stroke": {
+          "hex": "#d95c59",
+          "alpha": 1.0
+        },
+        "stroke_width_pt": 1.2
+      },
+      {
+        "value": "Eastern outlet (Lake Tanganyika)",
+        "label": "Eastern outlet (Lake Tanganyika)",
+        "stroke": {
+          "hex": "#b54e4b",
+          "alpha": 1.0
+        },
+        "stroke_width_pt": 1
+      },
+      {
+        "value": "Katanga corridor",
+        "label": "Katanga corridor",
+        "stroke": {
+          "hex": "#d95c59",
+          "alpha": 1.0
+        },
+        "stroke_width_pt": 1.6
+      },
+      {
+        "value": "Katanga corridor (eastern outlet)",
+        "label": "Katanga corridor (eastern outlet)",
+        "stroke": {
+          "hex": "#d95c59",
+          "alpha": 1.0
+        },
+        "stroke_width_pt": 1.6
+      },
+      {
+        "value": "Katanga corridor (southern outlet)",
+        "label": "Katanga corridor (southern outlet)",
+        "stroke": {
+          "hex": "#d95c59",
+          "alpha": 1.0
+        },
+        "stroke_width_pt": 1.6
+      },
+      {
+        "value": "Katanga corridor (western outlet)",
+        "label": "Katanga corridor (western outlet)",
+        "stroke": {
+          "hex": "#d95c59",
+          "alpha": 1.0
+        },
+        "stroke_width_pt": 1.6
+      },
+      {
+        "value": "Northeastern outlet",
+        "label": "Northeastern outlet",
+        "stroke": {
+          "hex": "#b54e4b",
+          "alpha": 1.0
+        },
+        "stroke_width_pt": 1
+      },
+      {
+        "value": "Regional context",
+        "label": "Regional context",
+        "stroke": {
+          "hex": "#713634",
+          "alpha": 1.0
+        },
+        "stroke_width_pt": 0.7
+      },
+      {
+        "value": "Regional context (rival outlet)",
+        "label": "Regional context (rival outlet)",
+        "stroke": {
+          "hex": "#8b4a47",
+          "alpha": 1.0
+        },
+        "stroke_width_pt": 0.8
+      }
+    ],
+    "default": {
+      "stroke": {
+        "hex": "#828282",
+        "alpha": 1.0
+      },
+      "stroke_width_pt": 1
+    }
+  },
+  "railways_under_construction_1933": {
+    "arcgis_layer": "Railways_Under_Construction_1933",
+    "map": "map3",
+    "visible_in_arcgis": false,
+    "layer_transparency_pct": 0,
+    "renderer": "UniqueValueRenderer",
+    "field": "outcome",
+    "classes": [
+      {
+        "value": "Never built",
+        "label": "Never built",
+        "stroke": {
+          "hex": "#8b4a47",
+          "alpha": 1.0
+        },
+        "stroke_width_pt": 0.9,
+        "dash_pt": [
+          2,
+          2
+        ]
+      },
+      {
+        "value": "Opened 1931 (Dardano still shows it under construction)",
+        "label": "Opened 1931 (Dardano still shows it under construction)",
+        "stroke": {
+          "hex": "#d95c59",
+          "alpha": 1.0
+        },
+        "stroke_width_pt": 1.2
+      }
+    ],
+    "default": {
+      "stroke": {
+        "hex": "#828282",
+        "alpha": 1.0
+      },
+      "stroke_width_pt": 1
+    }
+  },
+  "shipping_lines_lnt_1933": {
+    "arcgis_layer": "Shipping_Lines_LNT_1933",
+    "map": "map3",
+    "visible_in_arcgis": true,
+    "layer_transparency_pct": 0,
+    "renderer": "UniqueValueRenderer",
+    "field": "name_en",
+    "classes": [
+      {
+        "value": "Circumnavigation line",
+        "label": "Circumnavigation line",
+        "stroke": {
+          "hex": "#6a6a6a",
+          "alpha": 1.0
+        },
+        "stroke_width_pt": 0.9
+      },
+      {
+        "value": "Congo line",
+        "label": "Congo line",
+        "stroke": {
+          "hex": "#6a6a6a",
+          "alpha": 1.0
+        },
+        "stroke_width_pt": 0.9
+      },
+      {
+        "value": "Congo line, dotted continuation",
+        "label": "Congo line, dotted continuation",
+        "stroke": {
+          "hex": "#6a6a6a",
+          "alpha": 1.0
+        },
+        "stroke_width_pt": 0.9,
+        "dash_pt": [
+          2,
+          6
+        ]
+      },
+      {
+        "value": "South Africa express line",
+        "label": "South Africa express line",
+        "stroke": {
+          "hex": "#6a6a6a",
+          "alpha": 1.0
+        },
+        "stroke_width_pt": 0.9
+      }
+    ],
+    "default": {
+      "stroke": {
+        "hex": "#828282",
+        "alpha": 1.0
+      },
+      "stroke_width_pt": 1
+    }
+  },
+  "study_region_1933": {
+    "arcgis_layer": "Study_Region_1933",
+    "map": "map3",
+    "visible_in_arcgis": false,
+    "layer_transparency_pct": 35,
+    "renderer": "SimpleRenderer",
+    "symbol": {
+      "stroke": {
+        "hex": "#3a3a3a",
+        "alpha": 1.0
+      },
+      "stroke_width_pt": 0.6,
+      "fill": {
+        "hex": "#171717",
+        "alpha": 1.0
+      }
+    }
+  },
+  "study_region_1933_dissolve": {
+    "arcgis_layer": "Study_Region_1933_Dissolve",
+    "map": "map3",
+    "visible_in_arcgis": false,
+    "layer_transparency_pct": 35,
+    "renderer": "SimpleRenderer",
+    "symbol": {
+      "stroke": {
+        "hex": "#ff0000",
+        "alpha": 1.0
+      },
+      "stroke_width_pt": 1,
+      "fill": {
+        "hex": "#171717",
+        "alpha": 1.0
+      }
+    }
+  },
+  "_method_defaults": {
+    "gcp": {
+      "note": "colour by residual_km_projection_only",
+      "ramp": [
+        "#3a3a3a",
+        "#f2f2f2"
+      ],
+      "radius_px": 3
+    },
+    "modern_rail_scored": {
+      "note": "colour by red_cov 0\u21921",
+      "ramp": [
+        "#2a2a2a",
+        "#b0453c"
+      ],
+      "width_px": 0.8
+    },
+    "shipping_raw": {
+      "stroke": {
+        "hex": "#6a6a6a",
+        "alpha": 0.9
+      },
+      "width_px": 0.8
+    },
+    "rail_buffer": {
+      "note": "ArcGIS: fill #0064ff ~37% alpha, layer 75% transparent; suggest muted outline-only on web",
+      "fill": {
+        "hex": "#0064ff",
+        "alpha": 0.09
+      },
+      "stroke": {
+        "hex": "#6e6e6e",
+        "alpha": 1
+      }
+    }
+  }
+}

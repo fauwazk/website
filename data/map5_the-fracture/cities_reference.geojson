@@ -1,0 +1,16 @@
+{
+  "type": "FeatureCollection",
+  "name": "cities_reference",
+  "note": "Web-side orientation markers for The Fracture. Approximate city-centre coordinates (WGS84). Not sized by population.",
+  "features": [
+    {"type": "Feature", "properties": {"name": "Kinshasa", "default_visible": true}, "geometry": {"type": "Point", "coordinates": [15.3136, -4.3224]}},
+    {"type": "Feature", "properties": {"name": "Kisangani", "default_visible": true}, "geometry": {"type": "Point", "coordinates": [25.1910, 0.5153]}},
+    {"type": "Feature", "properties": {"name": "Lubumbashi", "default_visible": true}, "geometry": {"type": "Point", "coordinates": [27.4794, -11.6609]}},
+    {"type": "Feature", "properties": {"name": "Kolwezi", "default_visible": true}, "geometry": {"type": "Point", "coordinates": [25.4667, -10.7148]}},
+    {"type": "Feature", "properties": {"name": "Goma", "default_visible": true}, "geometry": {"type": "Point", "coordinates": [29.2228, -1.6792]}},
+    {"type": "Feature", "properties": {"name": "Bukavu", "default_visible": true}, "geometry": {"type": "Point", "coordinates": [28.8608, -2.5083]}},
+    {"type": "Feature", "properties": {"name": "Bunia", "default_visible": true}, "geometry": {"type": "Point", "coordinates": [30.2522, 1.5594]}},
+    {"type": "Feature", "properties": {"name": "Kananga", "default_visible": false}, "geometry": {"type": "Point", "coordinates": [22.4166, -5.8962]}},
+    {"type": "Feature", "properties": {"name": "Mbuji-Mayi", "default_visible": false}, "geometry": {"type": "Point", "coordinates": [23.5898, -6.1360]}}
+  ]
+}

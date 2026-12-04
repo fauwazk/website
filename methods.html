@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How this was made · The Geographies of Extraction</title>
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="methods">
+
+  <header class="site-bar">
+    <a class="site-title" href="index.html">The Geographies of Extraction</a>
+    <nav class="site-nav" aria-label="Methods sections">
+      <a href="#logic">Logic</a>
+      <a href="#sources">Sources</a>
+      <a href="#unequal">Unequal Earths</a>
+      <a href="#scars">The Scars</a>
+      <a href="#imprint">The Imprint</a>
+      <a href="#fracture">The Fracture</a>
+      <a href="#limits">Limitations</a>
+      <a class="methods-link" href="index.html">← Back to the atlas</a>
+    </nav>
+  </header>
+
+  <div id="tooltip" hidden></div>
+
+  <main class="m-main">
+
+    <header class="m-intro">
+      <p class="kicker">Methodological companion</p>
+      <h1>How this was made</h1>
+      <p>This is where the decisions behind each map are shown: the sources, the formulas, the intermediate layers, and the places where the evidence is thinner than a finished map suggests.</p>
+    </header>
+
+    <!-- ============================ A ============================ -->
+    <section class="m-section" id="logic">
+      <p class="m-label">A</p>
+      <h2>Project logic</h2>
+      <ol class="m-sequence">
+        <li><span>Distribution</span> Where is extraction concentrated globally?</li>
+        <li><span>Landscape</span> What does extraction physically produce on the ground?</li>
+        <li><span>Infrastructure</span> What territorial systems made extraction possible?</li>
+        <li><span>Circulation</span> How do different minerals leave the territory?</li>
+        <li><span>Sovereignty</span> What forms of control and instability form around different mineral economies?</li>
+      </ol>
+      <p>The sequence starts at the global scale because that is where extraction is usually described: as national production and national supply. The first map establishes how unevenly the economic weight of mining is distributed. The project then moves into the Democratic Republic of the Congo, where the global figure becomes a territory with landscapes, railways, routes and contested control.</p>
+      <p class="m-question">Why do different minerals generate different spatial regimes, even when they emerge from the same country?</p>
+    </section>
+
+    <!-- ============================ B ============================ -->
+    <section class="m-section" id="sources">
+      <p class="m-label">B</p>
+      <h2>Data and sources</h2>
+
+      <div class="m-cols">
+        <div>
+          <h3>Unequal Earths</h3>
+          <dl class="m-sources">
+            <dt>Mine production</dt>
+            <dd>USGS Mineral Commodity Summaries: MCS2023 for 2021, MCS2024 for 2022–2023, MCS2026 for 2024–2025. World mine-production tables only.</dd>
+            <dt>Prices</dt>
+            <dd>World Bank Commodity Price Data (Pink Sheet), annual nominal prices. Cobalt: USGS MCS2026 annual LME cash price, converted from US$/lb.</dd>
+            <dt>GDP</dt>
+            <dd>World Bank World Development Indicators, GDP (current US$), NY.GDP.MKTP.CD.</dd>
+            <dt>Period</dt>
+            <dd>2021–2025, each year calculated separately.</dd>
+            <dt>Commodities (11)</dt>
+            <dd>Cobalt, copper, lead, tin, nickel, zinc, gold, platinum, silver, iron ore, phosphate rock.</dd>
+            <dt>Boundaries</dt>
+            <dd>UN Geospatial, BNDA simplified world boundaries.</dd>
+          </dl>
+          <ul class="m-links" id="unequal-links"></ul>
+        </div>
+        <div>
+          <h3>The Scars</h3>
+          <dl class="m-sources">
+            <dt>Satellite imagery</dt>
+            <dd>Google Earth Pro historical imagery. Providers vary by date: Maxar Technologies, Airbus, and Landsat / Copernicus for 1985. Dates run from 1985 to 2026; each image is listed in section D.</dd>
+            <dt>Sites</dt>
+            <dd>IPIS mine-site records (names, positions, mineral category).</dd>
+            <dt>Locator map</dt>
+            <dd>DRC boundary and lakes, the same files as The Fracture.</dd>
+          </dl>
+        </div>
+        <div>
+          <h3>The Imprint</h3>
+          <dl class="m-sources">
+            <dt>Archive</dt>
+            <dd>Dardano, A. (1933). <em>Africa. Navigazione Libera Triestina S.A. – Trieste.</em> 1:10,000,000. Ministero delle Colonie, Servizio Cartografico; Istituto Italiano d'Arti Grafiche, Bergamo. David Rumsey Map Collection, list no. 15313.002.</dd>
+            <dt>Historical boundaries</dt>
+            <dd>Schvitz, G., Girardin, L., Rüegger, S., Weidmann, N. B., Cederman, L.-E. &amp; Gleditsch, K. S. (2022). Mapping the International System, 1886–2019: The CShapes 2.0 Dataset. <em>Journal of Conflict Resolution.</em> Snapshot for 1 November 1933.</dd>
+            <dt>Railways and ports</dt>
+            <dd>Reconstructed from Dardano 1933, using the USGS <em>Geospatial Data for the Mineral Industries and Related Infrastructure of Africa</em> rail and port layers (derived from OpenStreetMap) for geometry. Port locations not in the USGS layer come from a gazetteer.</dd>
+            <dt>Shipping routes</dt>
+            <dd>Navigazione Libera Triestina services as drawn by Dardano, rebuilt port to port.</dd>
+            <dt>Mineral deposits</dt>
+            <dd>USGS deposits (Professional Paper 1802, via the Africa minerals geodatabase), present day. Used as a comparative overlay, not as 1933 data.</dd>
+            <dt>Lakes</dt>
+            <dd>Natural Earth.</dd>
+          </dl>
+        </div>
+        <div>
+          <h3>The Fracture</h3>
+          <dl class="m-sources">
+            <dt>Conflict events</dt>
+            <dd>Armed Conflict Location &amp; Event Data (ACLED). Events in the DRC, 1 January 2021 – 29 October 2026.</dd>
+            <dt>Mine sites</dt>
+            <dd>IPIS, open data on artisanal mine sites in the DRC (<code>cod_mines_opendata</code>). Of the 3,469 sites retained, 2,788 come from IPIS's own visits and 681 from third-party surveys. Visit dates run from 2009 to 2026.</dd>
+            <dt>Roads</dt>
+            <dd>OpenStreetMap: trunk, primary and secondary roads.</dd>
+            <dt>Boundaries</dt>
+            <dd>GADM 3.6 (country and province boundaries). Lakes: Natural Earth 4.1.0.</dd>
+            <dt>City markers</dt>
+            <dd>Approximate city-centre positions, for orientation only.</dd>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ C ============================ -->
+    <section class="m-section" id="unequal">
+      <p class="m-label">C</p>
+      <h2>Building Unequal Earths</h2>
+
+      <div class="formula">
+        <p class="formula-name">Mineral dependency index</p>
+        <p class="formula-body">
+          <span class="frac"><span>estimated annual selected-mineral production value</span><span>annual GDP</span></span>
+          <span class="times">× 100</span>
+        </p>
+        <p class="formula-note">Production value = Σ (mine production × same-year price) across the 11 commodities.</p>
+      </div>
+
+      <ol class="m-steps">
+        <li>Calculate the index for each year from 2021 to 2025.</li>
+        <li>Take the five-year mean. Only countries with all five annual values receive one: missing production is never treated as zero.</li>
+        <li>Join the result to the world country geometry by ISO3 code.</li>
+        <li>Classify the normal map into five manual classes: 0–0.25%, 0.25–1%, 1–5%, 5–15% and 15%+.</li>
+        <li>Generate the cartogram from the same analytical values.</li>
+      </ol>
+
+      <h3>The highest-ranking countries</h3>
+      <p class="m-caption">Read directly from <code>cartogram_index_calculation.csv</code>. Annual values are % of GDP.</p>
+      <div class="table-wrap"><table class="m-table" id="rank-table"></table></div>
+      <button class="text-btn" id="rank-more" hidden>Show all countries with complete data</button>
+
+      <h3>Resizing the world</h3>
+      <p>The cartogram was generated in ArcGIS Pro (Generate Contiguous Cartogram, <em>Diffusion</em> method) on the Equal Earth country geometry. Used directly, the index is so uneven that a handful of countries swallow the map and most others collapse into slivers. Several weightings were tested, all of which keep the order of countries unchanged:</p>
+      <ul class="m-iter">
+        <li><span>v2</span> power 0.6 of the index</li>
+        <li><span>v4</span> power 0.4 of the index</li>
+        <li><span>final</span> <strong>centre-compressed, 35%</strong>: median + 0.35 × (index − median)</li>
+      </ul>
+      <p>The final weight keeps 35% of each country's distance from the median, pulling both extremes inward. The chart compares the raw index with the weight that sized the final cartogram.</p>
+      <div class="weight-chart" id="weight-chart"></div>
+
+      <div class="m-note">
+        <p><strong>Technical weight, not data.</strong> Countries without a complete 2021–2025 series are given a technical baseline of <span id="baseline-raw">0.01</span>% before compression, so that the world stays complete. Because the final weighting compresses every value toward the median (<span id="median-val">…</span>%), that baseline becomes a render weight of about <span id="baseline-c35">…</span>, close to the smallest measured countries. These countries are drawn with a separate no-data colour. Their size is a technical placeholder and must not be read as an analytical value.</p>
+      </div>
+    </section>
+
+    <!-- ============================ D ============================ -->
+    <section class="m-section" id="scars">
+      <p class="m-label">D</p>
+      <h2>Building The Scars</h2>
+      <p>The Scars is an atlas of satellite images of mine sites in the DRC. It asks what extraction physically produces on the ground. The images are the evidence: no change index (NDVI or similar) has been calculated, and the chapter makes no claims about conflict. Every table below is read from <code>scars_sites.json</code>, the manifest written during the image audit.</p>
+
+      <div class="m-stage">
+        <h3><span>1</span> Where the images come from</h3>
+        <p>Every image is <strong>Google Earth Pro historical imagery</strong>, saved with File › Save › Save Image at 3,840 × 2,160 pixels. The title, legend, scale bar and compass were switched off, and no pins, labels or overlays were visible. Google Earth assembles its historical imagery from several providers, so the images were <strong>not</strong> taken on the same date or by the same satellite. Each image keeps its own date and provider, listed in stage 4. Most come from Maxar Technologies or Airbus; the 1985 Mutoshi image is Landsat / Copernicus at about 30 m resolution, so it is visibly softer than the others.</p>
+        <p>The Google Earth logo and the imagery credit are kept in the bottom-left corner of every image. That credit is too small to read on screen, so the essay also prints it as a caption under each image.</p>
+      </div>
+
+      <div class="m-stage">
+        <h3><span>2</span> Choosing the sites</h3>
+        <p>Candidate sites were taken from the IPIS mine-site records used in The Fracture, and from sites that looked promising in earlier exploration. A site was kept only if Google Earth had at least two dates that each covered the whole frame and showed visible change. Its mineral group is IPIS's category. The atlas holds <strong data-scars="sites">5</strong> sites and <strong data-scars="images">11</strong> dated images.</p>
+        <div class="table-wrap"><table class="m-table scars-inv" id="sc-sites"></table></div>
+        <p>Not captured: Mwangezi (not found in the IPIS data under that name, so no imagery was taken), and candidates in Djugu (Ituri) and Beni.</p>
+      </div>
+
+      <div class="m-stage">
+        <h3><span>3</span> Matching the image extents</h3>
+        <p>At each site, every date was saved from <strong>one fixed camera position</strong>: the same centre, the same eye altitude, north up and no tilt. Only Google Earth's history slider moved between saves, so the dates register spatially without any warping. Coverage was checked for each date by reading the imagery date in all four corners and at the centre; a date was kept only when one image covered the whole frame. At Rubaya and Camp Tembo the view was panned from the saved position before capture, so their camera centres are approximate. Google Earth does not export image extents in degrees, and none are estimated here.</p>
+        <p><strong>Crop and resize.</strong> At Kolwezi – Mutoshi the 2022 image had an 80-pixel strip of a different date along its right edge. All three Mutoshi dates were therefore cropped identically to 3,760 × 2,160, from the right edge only, leaving the credit untouched. No other image was cropped. For the web, each image was resized (Lanczos) to 2,560 px wide for the viewer and 640 px wide for the atlas, and saved as JPEG. The 4K originals are kept unchanged outside the website.</p>
+        <p><strong>No colour correction.</strong> No image was colour-corrected, sharpened or adjusted, and the site applies no filters. Differences in colour or haze between dates (for example Rubaya 2010, which is greyer than 2025) come from the source imagery.</p>
+        <p><strong>Between dates</strong> the viewer crossfades for about 0.3 seconds between two real images and always settles on a real one. No intermediate frames are generated.</p>
+      </div>
+
+      <div class="m-stage">
+        <h3><span>4</span> Every image</h3>
+        <div class="table-wrap"><table class="m-table scars-inv" id="sc-images"></table></div>
+        <p class="m-caption">Excluded: <span id="sc-excluded"></span></p>
+      </div>
+
+      <div class="m-stage">
+        <h3><span>5</span> Choosing the four cases</h3>
+        <p>Four of the five sites are followed in the essay. They were chosen for clear visible change, well-aligned imagery, contrast between extractive regimes, geographic spread and a different landscape story at each. They were not chosen as the most violent or the "worst" mines. Kolwezi – Mutoshi stays in the atlas as a deep-time example, with all three of its dates.</p>
+        <p>The table gives the context from The Fracture that was consulted when choosing them: the mineral regime of the 2,500 km² hexagon containing each site, and its ACLED events for 2021–2026. These figures are shown here only; they do not appear in the chapter.</p>
+        <div class="table-wrap"><table class="m-table scars-inv" id="sc-context"></table></div>
+      </div>
+    </section>
+
+    <!-- ============================ E ============================ -->
+    <section class="m-section" id="imprint">
+      <p class="m-label">E</p>
+      <h2>Building The Imprint</h2>
+
+      <div class="m-stage">
+        <h3><span>1</span> Reading the archive</h3>
+        <p>Dardano's map was drawn by the Italian Ministry of Colonies' cartographic service for the shipping company Navigazione Libera Triestina. Its legend separates three kinds of line that are easy to confuse:</p>
+        <ul>
+          <li><em>Ferrovie costruite</em>, solid red: railways built.</li>
+          <li><em>Ferrovie in costruzione</em>, dashed red: railways under construction.</li>
+          <li><em>Linea del Congo</em>, <em>Linea celere Sud-Africa</em>, <em>Linea del periplo</em>: the company's <strong>shipping services</strong>, not overland corridors. The overland connections from Katanga toward Rhodesia, Beira, South Africa and Lobito are carried only by the railway symbols.</li>
+        </ul>
+        <p>The scan (David Rumsey 15313.002) was georeferenced from 223 graticule intersections. The printed grid fits a Lambert azimuthal equal-area projection centred on 0°, 20°E, and a thin-plate correction absorbs paper stretch and fold lines. Cross-validated accuracy is about 3.4 km on the ground.</p>
+      </div>
+
+      <div class="m-stage">
+        <h3><span>2</span> Reconstructing the network</h3>
+        <p>Tracing every line by hand from a 1:10,000,000 sheet would add kilometres of positional error. Instead, each modern rail segment was scored by how much of it sits on Dardano's red ink, and each 1933 line was routed station to station along the modern track. The archive decides which lines existed; modern geometry draws them. The three lines with no modern track were traced from the scan.</p>
+        <p>Shipping routes were rebuilt as clean port-to-port paths through water, following Dardano's routes and landing exactly on the port points.</p>
+        <p>Two archival discrepancies are kept in the data. <strong>Tenke–Dilolo</strong> is drawn as under construction although it opened in 1931, so the public map shows it as built. <strong>Congo–Océan</strong> is drawn as complete a year before it opened (1934).</p>
+      </div>
+
+      <div class="m-stage">
+        <h3><span>3</span> Building the analytical rail network</h3>
+        <p>The proximity analysis uses a separate layer, <code>Railways_Analysis_1933</code>, which differs from the public railway layer:</p>
+        <ul>
+          <li>constructed railways are included;</li>
+          <li>lines that are regional context only (the South African network and the rival Congo–Océan outlet) are excluded;</li>
+          <li>Tenke–Dilolo, shown under construction by Dardano but open since 1931, is included as constructed;</li>
+          <li>the three lines that were never built are excluded.</li>
+        </ul>
+      </div>
+
+      <div class="m-stage">
+        <h3><span>4</span> Testing proximity</h3>
+        <p>Geodesic buffers of 25, 50 and 100 km were drawn around the analytical network. The number of deposits in each commodity group inside each buffer was counted (Summarize Within) and compared with the total inside the study region: the ten 1933 territories intersected by the analysed railways.</p>
+      </div>
+
+      <div class="m-map-wrap">
+        <div class="m-map" id="methods-map"></div>
+        <div class="m-map-controls" id="methods-controls">
+          <div class="radio-row" role="radiogroup" aria-label="Rail buffer distance">
+            <span class="ctl-label">Buffer</span>
+            <label><input type="radio" name="buffer" value="0"> None</label>
+            <label><input type="radio" name="buffer" value="25" checked> 25 km</label>
+            <label><input type="radio" name="buffer" value="50"> 50 km</label>
+            <label><input type="radio" name="buffer" value="100"> 100 km</label>
+          </div>
+          <div class="toggle-row">
+            <label class="layer-toggle"><input type="checkbox" data-layer="analysis" checked><span class="sw line" style="--c:#d95c59"></span><span class="label">Analytical rail network</span></label>
+            <label class="layer-toggle"><input type="checkbox" data-layer="public"><span class="sw line thin" style="--c:#713634"></span><span class="label">Public rail layer (for comparison)</span></label>
+            <label class="layer-toggle"><input type="checkbox" data-layer="study" checked><span class="sw fill" style="--c:transparent; --o:#8a8a8a"></span><span class="label">Study region</span></label>
+            <label class="layer-toggle"><input type="checkbox" data-layer="deposits" checked><span class="sw dot" style="--c:#5e8fbf"></span><span class="label">Deposits</span></label>
+            <label class="archive-control">
+              <input type="checkbox" id="m-archive-toggle"><span class="label">Dardano 1933</span>
+              <input type="range" id="m-archive-opacity" min="0" max="100" value="75" aria-label="Opacity of the 1933 map">
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <h3>Share of deposits within each distance of the 1933 rail</h3>
+      <p class="m-caption">Read directly from <code>buffer_stats.json</code> (ArcGIS Summarize Within). Each cell shows the percentage and, below it, deposits inside the buffer / deposits in the study region. The highlighted column follows the buffer selected on the map.</p>
+      <div class="table-wrap"><table class="m-table proximity" id="proximity-table"></table></div>
+      <p class="m-note small">Uranium has only three deposits in the study region. Its figures should not be interpreted strongly.</p>
+    </section>
+
+    <!-- ============================ F ============================ -->
+    <section class="m-section" id="fracture">
+      <p class="m-label">F</p>
+      <h2>Building The Fracture</h2>
+      <p>The Fracture asks whether conflict in the DRC is spread evenly across mineral economies, or whether particular mineral geographies are associated with different levels of instability. It compares ACLED conflict events with IPIS artisanal mine sites on a grid of 2,500 km² hexagons covering the country. Every figure below is read from <code>fracture_stats.json</code>, computed from the final GIS layers.</p>
+
+      <div class="m-stage">
+        <h3><span>1</span> Cleaning the mine records</h3>
+        <p>The IPIS data records <em>visits</em>, not mines. The same site can be surveyed several times, and each survey is a separate record sharing the site's <code>pcode</code>. To count each mine once:</p>
+        <ol class="m-steps">
+          <li><code>visit_date</code> was converted into a sortable numeric helper field;</li>
+          <li>records were sorted by <code>pcode</code> (ascending), then by visit date (most recent first);</li>
+          <li>duplicate <code>pcode</code> values were removed, keeping the most recent visit.</li>
+        </ol>
+        <div class="m-figures">
+          <div><strong data-stat="fracture:mines.visits:int">7,419</strong><span>mine-visit records</span></div>
+          <div><strong data-stat="fracture:mines.duplicate_groups:int">1,616</strong><span>sites visited more than once</span></div>
+          <div><strong data-stat="fracture:mines.removed:int">3,950</strong><span>repeat visits removed</span></div>
+          <div class="is-result"><strong data-stat="fracture:mines.retained:int">3,469</strong><span>unique mine sites</span></div>
+        </div>
+        <p>Within the 3,469 sites, IPIS flags <span data-stat="fracture:mines.gold:int">2,234</span> as gold mines, <span data-stat="fracture:mines.t3:int">1,124</span> as 3T mines (tin, tantalum, tungsten) and <span data-stat="fracture:mines.cuco:int">163</span> as copper/cobalt mines. The flags can overlap: <span data-stat="fracture:mines.gold_and_t3">128</span> sites are gold and 3T, <span data-stat="fracture:mines.gold_and_cuco">4</span> are gold and copper/cobalt, and <span data-stat="fracture:mines.t3_and_cuco">0</span> are 3T and copper/cobalt. <span data-stat="fracture:mines.none_of_three">80</span> sites carry none of the three flags and are shown as other minerals.</p>
+        <p>On the map each site is drawn once, in one category: gold, gold + 3T, 3T, copper/cobalt (all 163, including the 4 that also report gold) or other. Points are 30% transparent and never clustered, because the individual pattern matters.</p>
+      </div>
+
+      <div class="m-stage">
+        <h3><span>2</span> Building the conflict surface</h3>
+        <p>ACLED events from 2021 to 2026 were counted inside a tessellation of 2,500 km² hexagons covering the DRC (<span data-stat="fracture:hexes.n:int">1,039</span> cells, <span data-stat="fracture:hexes.events_total:int">18,218</span> events in all). The GIS analysis used the Africa Albers Equal Area Conic projection, so every cell covers the same area on the ground.</p>
+        <p>Event counts are extremely skewed: most cells have none, a few have more than a thousand. A log transformation, log<sub>10</sub>(events + 1), was used first to find visually useful class breaks. The final public field is <code>ACLED_Count</code>, the event count itself, rebuilt from that log value. Earlier fields aliased "Count of Points" became ambiguous after several Summarize Within operations and are not used.</p>
+        <div class="table-wrap"><table class="m-table compact" id="fr-classes"></table></div>
+        <p class="m-caption">29 or more events is the project's high-conflict threshold; 182 or more is the highest class. Cells with no events are left transparent.</p>
+      </div>
+
+      <div class="m-stage">
+        <h3><span>3</span> Joining minerals to conflict</h3>
+        <p>Mine sites were summarised within the conflict hexagons, the mineral groups were pivoted into separate count fields and joined back to the final hexagon layer. Each hexagon then received one mutually exclusive <em>mineral regime</em>, according to which groups of mine sites it contains.</p>
+        <div class="m-note">
+          <p><strong>A correction made for the website.</strong> In the GIS, the mine-category field swaps the labels for 3T and copper/cobalt, and files the 128 gold + 3T sites under copper/cobalt. The hexagon regimes inherited this. For this website, mine categories and hexagon regimes were recomputed directly from the IPIS mineral flags (<code>is_gold_mine</code>, <code>is_3t_mine</code>, <code>is_2c_mine</code>) through a spatial join of the 3,469 sites to the hexagons. The source GIS layers are unchanged. The corrected regimes are used throughout this page and the essay.</p>
+        </div>
+        <div class="table-wrap"><table class="m-table compact" id="fr-regime-counts"></table></div>
+        <details class="m-details">
+          <summary>Compare with the regime labels in the GIS</summary>
+          <div class="table-wrap"><table class="m-table compact" id="fr-relabel"></table></div>
+        </details>
+      </div>
+
+      <div class="m-stage">
+        <h3><span>4</span> Comparing mineral regimes</h3>
+        <p>Because the conflict counts are so skewed, a few extreme cells can dominate a mean. The clearest comparison is the share of hexagons in each regime that reach the high-conflict threshold of 29 or more events. The groups differ greatly in size, and are shown with their counts.</p>
+        <div class="share-chart" id="fr-share"></div>
+        <div class="table-wrap"><table class="m-table" id="fr-regimes"></table></div>
+        <p class="m-note small">The two smallest groups, gold + copper/cobalt (3 hexagons) and gold + 3T + copper/cobalt (2), are too small to interpret on their own.</p>
+      </div>
+
+      <div class="m-stage">
+        <h3><span>5</span> Testing proximity</h3>
+        <p>Large hexagons draw arbitrary lines. A conflict event can sit a few kilometres from a mine and still fall in the neighbouring cell. To test proximity rather than co-location, a <strong>50 km geodesic buffer</strong> was drawn around the cleaned mine sites and dissolved into one zone. Hexagons were then split by whether they intersect it.</p>
+      </div>
+
+      <div class="m-map-wrap">
+        <div class="m-map" id="fracture-methods-map"></div>
+        <div class="m-map-controls" id="fracture-controls">
+          <div class="toggle-row">
+            <label class="layer-toggle"><input type="checkbox" data-layer="buffer"><span class="sw fill" style="--c:rgba(242,242,242,0.08); --o:#bdbdbd"></span><span class="label">50 km mining zone</span></label>
+            <label class="layer-toggle"><input type="checkbox" data-layer="conflict" checked><span class="sw fill" style="--c:#963c40; --o:#963c40"></span><span class="label">Conflict</span></label>
+            <label class="layer-toggle"><input type="checkbox" data-layer="extreme"><span class="sw fill" style="--c:#d95c59; --o:#d95c59"></span><span class="label">Only 182+ cells</span></label>
+            <label class="layer-toggle"><input type="checkbox" data-layer="mines" checked><span class="sw dot" style="--c:#c8a45d"></span><span class="label">Mine sites</span></label>
+            <label class="layer-toggle"><input type="checkbox" data-layer="roads"><span class="sw line thin" style="--c:#6a6a6a"></span><span class="label">Roads</span></label>
+          </div>
+        </div>
+      </div>
+
+      <div class="table-wrap"><table class="m-table" id="fr-zone"></table></div>
+      <p>Every hexagon in the highest class falls inside the zone. Of the <span data-stat="fracture:extreme.n">22</span> cells with 182 or more events:</p>
+      <ul class="m-list" id="fr-extreme">
+        <li>all <span data-stat="fracture:extreme.in_zone">22</span> intersect the 50 km mining zone;</li>
+        <li>gold sites are present in <span data-stat="fracture:extreme.gold">17</span>, 3T sites in <span data-stat="fracture:extreme.t3">9</span> and copper/cobalt sites in <span data-stat="fracture:extreme.cuco">1</span> (the same cell also contains gold and 3T);</li>
+        <li><span data-stat="fracture:extreme.no_mine_in_hex">5</span> contain no mine site inside the cell itself, yet lie within 50 km of one.</li>
+      </ul>
+      <p>Those five cells are why proximity is the better test: asking only whether a mine falls in the same hexagon would miss them.</p>
+
+      <div class="m-stage">
+        <h3><span>6</span> Limitations</h3>
+        <dl class="m-limits">
+          <dt>Association is not causation</dt>
+          <dd>The analysis shows where conflict and mapped mining coincide. It does not show that mining causes conflict, that gold causes violence, or that copper and cobalt regions are peaceful.</dd>
+          <dt>Recorded events</dt>
+          <dd>ACLED records reported conflict events. It does not capture every form of violence, and reporting is uneven across places and years.</dd>
+          <dt>Artisanal sites, not every mine</dt>
+          <dd>IPIS primarily maps artisanal mine sites. It is not a complete inventory of industrial extraction, which matters most for the copper and cobalt south.</dd>
+          <dt>Clustered for many reasons</dt>
+          <dd>Mines and conflict are both geographically clustered, for historical and political reasons that reach well beyond mining.</dd>
+          <dt>The 50 km threshold</dt>
+          <dd>The buffer is an analytical choice of proximity. It is not a claim that mines exert an effect exactly 50 km outward.</dd>
+          <dt>Hexagon size</dt>
+          <dd>The 2,500 km² grid affects how events and mine sites are grouped. A different cell size or grid position would change individual counts.</dd>
+          <dt>No controls</dt>
+          <dd>The comparison does not independently control for population, road density, border proximity, the territorial histories of armed groups or other confounding variables.</dd>
+          <dt>Corrected labels</dt>
+          <dd>The web figures use mine categories recomputed from the IPIS flags (see stage 3). They differ from the regime labels stored in the GIS, which should be recalculated there.</dd>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ============================ G ============================ -->
+    <section class="m-section" id="limits">
+      <p class="m-label">G</p>
+      <h2>Decisions and limitations</h2>
+      <dl class="m-limits">
+        <dt>What the global index is</dt>
+        <dd>It compares estimated mineral-production value with GDP. It is not a calculation of mining's direct contribution to GDP, and it is not rent, profit, tax revenue or value retained in the country.</dd>
+
+        <dt>Eleven commodities, not all minerals</dt>
+        <dd>The index covers a selected basket. USGS world tables list major producers and group smaller ones as “Other countries”, so some producers cannot be measured and are shown without data rather than as zero.</dd>
+
+        <dt>Price assumptions</dt>
+        <dd>One world price per commodity per year. Iron ore uses USGS usable-ore production with the World Bank 62% Fe price, without adjusting for grade.</dd>
+
+        <dt>The cartogram's weighting</dt>
+        <dd>The final cartogram uses a compressed weight so the map remains legible. Country order is preserved, but relative areas understate the real gaps between countries. The colours always show the uncompressed index.</dd>
+
+        <dt>Alignment, not causation</dt>
+        <dd>The Imprint compares historical infrastructure with currently mapped mineral deposits. It identifies spatial alignment. It is not proof that a railway was built for any given deposit, and later-known deposits were not necessarily known in 1933.</dd>
+
+        <dt>The archive is a source, not ground truth</dt>
+        <dd>Dardano's map carries the conventions, commercial purpose and knowledge limits of its time. Its information was already a few years out of date when printed: Tenke–Dilolo appears unfinished, while Congo–Océan appears complete before it opened.</dd>
+
+        <dt>Modern geometry for historical lines</dt>
+        <dd>Lines known to exist in 1933 were drawn along modern track, because tracing a small-scale archival map would introduce unnecessary positional error. Where alignments changed after 1933, the reconstruction follows the modern route.</dd>
+
+        <dt>Distances</dt>
+        <dd>The rail buffers are geodesic 25, 50 and 100 km distances, calculated on the ellipsoid rather than in projected map units.</dd>
+
+        <dt>What is not mapped</dt>
+        <dd>Dardano's caravan routes and the river legs of the Congo's mixed rail–river routes are not included. Ports are placed at each transfer point, but the river reaches themselves are not drawn.</dd>
+      </dl>
+    </section>
+
+  </main>
+
+  <footer class="site-foot">
+    <a class="methods-cta" href="index.html">← Back to the atlas</a>
+  </footer>
+
+  <script src="https://unpkg.com/d3@7.9.0/dist/d3.min.js"></script>
+  <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/imprint.js"></script>
+  <script src="js/methods.js"></script>
+  <script src="js/fracture.js"></script>
+  <script src="js/fracture-methods.js"></script>
+  <script src="js/scars-methods.js"></script>
+</body>
+</html>

@@ -1,0 +1,151 @@
+{
+ "title": "Extraction, Exports and Income",
+ "unit": "Index, 2015 = 100",
+ "years": [
+  2015,
+  2016,
+  2017,
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024
+ ],
+ "series": [
+  {
+   "id": "output",
+   "label": "Physical mineral output",
+   "color": "#3F8EDB",
+   "values": [
+    100.0,
+    97.6,
+    107.6,
+    122.7,
+    141.1,
+    149.6,
+    170.4,
+    232.4,
+    273.2,
+    297.0
+   ],
+   "raw": [
+    7.86,
+    7.67,
+    8.46,
+    9.65,
+    11.09,
+    11.75,
+    13.39,
+    18.26,
+    21.47,
+    23.34
+   ],
+   "raw_unit": "US$ bn at fixed 2015 prices",
+   "raw_label": "Copper, cobalt and tin mine output (metal content) valued at fixed 2015 prices"
+  },
+  {
+   "id": "exports",
+   "label": "Official mineral exports",
+   "color": "#D77A2E",
+   "values": [
+    100.0,
+    78.6,
+    136.3,
+    219.7,
+    142.3,
+    150.0,
+    246.2,
+    284.2,
+    246.2,
+    316.3
+   ],
+   "raw": [
+    8.27,
+    6.5,
+    11.27,
+    18.18,
+    11.77,
+    12.41,
+    20.37,
+    23.51,
+    20.37,
+    26.17
+   ],
+   "raw_unit": "US$ bn, constant 2015 US$",
+   "raw_label": "DRC-declared exports of copper, cobalt and tin products, deflated to 2015 US$"
+  },
+  {
+   "id": "gdppc",
+   "label": "Real GDP per person",
+   "color": "#4FAF86",
+   "values": [
+    100.0,
+    96.9,
+    97.4,
+    99.9,
+    97.3,
+    95.0,
+    97.8,
+    103.6,
+    108.8,
+    111.8
+   ],
+   "raw": [
+    495.8,
+    480.5,
+    482.9,
+    495.3,
+    482.5,
+    470.9,
+    485.2,
+    513.5,
+    539.5,
+    554.1
+   ],
+   "raw_unit": "constant 2015 US$ per person",
+   "raw_label": "GDP per capita, constant 2015 US$ (World Bank WDI, NY.GDP.PCAP.KD)"
+  }
+ ],
+ "headline": {
+  "output_change_pct": 197,
+  "exports_change_pct": 216,
+  "gdppc_change_pct": 12
+ },
+ "supporting": {
+  "production_value_real_index": [
+   100.0,
+   86.1,
+   141.2,
+   187.5,
+   146.5,
+   154.0,
+   259.5,
+   336.4,
+   317.5,
+   335.7
+  ],
+  "production_value_note": "Production valued at each year's prices, deflated to 2015 US$ (price-sensitive; not shown on the chart).",
+  "basket_share_of_total_exports": [
+   0.953,
+   0.912,
+   0.942,
+   0.955,
+   0.94,
+   0.944,
+   0.958,
+   0.936,
+   0.924,
+   0.903
+  ],
+  "gdp_pc_1960_constant2015usd": 1302.8,
+  "gdp_pc_2024_constant2015usd": 554.1
+ },
+ "sources": [
+  "Mine production: USGS Minerals Yearbook, Congo (Kinshasa): 2019 edition (2015–2017), 2022 edition (2018–2019, revised), 2024 edition (2020–2024).",
+  "Fixed 2015 prices: World Bank Pink Sheet annual average (copper, tin); LME cobalt cash average from USGS Mineral Commodity Summaries 2020.",
+  "Exports: UN Comtrade, DRC as reporter, partner World, exports FOB. HS 2603, 7401, 7402, 7403 (copper); 2605, 2822, 8105 (cobalt); 2609, 8001 (tin). Deflated with the US GDP implicit price deflator (BEA), 2015 = 1.",
+  "GDP per person: World Bank, World Development Indicators, NY.GDP.PCAP.KD, GDP per capita (constant 2015 US$), database updated 11 Nov 2026."
+ ]
+}

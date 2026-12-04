@@ -1,0 +1,66 @@
+{
+  "id": "fizi-angote",
+  "name": "Fizi – Angote",
+  "ipis_mine": "Angote",
+  "longitude": 28.87452,
+  "latitude": -4.15356,
+  "province": "Sud-Kivu",
+  "territoire": "Fizi",
+  "mineral_group": "gold",
+  "mineral_label": "Gold",
+  "ipis_category": "Gold",
+  "hex_regime": "Gold only",
+  "hex_acled_events_2021_2026": 620,
+  "transformation": "River valleys → expanding alluvial gold workings",
+  "anchor": true,
+  "anchor_order": 3,
+  "camera": {
+    "center": [
+      28.87,
+      -4.16
+    ],
+    "eye_alt_ft": 16404,
+    "panned": false
+  },
+  "crop": null,
+  "dates": [
+    "2014-07-08",
+    "2026-06-27"
+  ],
+  "images": [
+    {
+      "date": "2014-07-08",
+      "credit": "Imagery © Google Earth / Maxar Technologies",
+      "provider": "Maxar Technologies",
+      "source_file": "datasets/map 2 - the scar/imagery/Fizi-Angote-gold_2014-07-08.jpg",
+      "source_px": [
+        3840,
+        2160
+      ],
+      "web": "assets/scars/sites/fizi-angote/web/2014-07-08.jpg",
+      "web_px": [
+        2560,
+        1440
+      ],
+      "thumb": "assets/scars/sites/fizi-angote/thumb/2014-07-08.jpg",
+      "note": "Hazy scene; smaller alluvial scars along streams"
+    },
+    {
+      "date": "2026-06-27",
+      "credit": "Imagery © Google Earth / Airbus",
+      "provider": "Airbus",
+      "source_file": "datasets/map 2 - the scar/imagery/Fizi-Angote-gold_2026-06-27.jpg",
+      "source_px": [
+        3840,
+        2160
+      ],
+      "web": "assets/scars/sites/fizi-angote/web/2026-06-27.jpg",
+      "web_px": [
+        2560,
+        1440
+      ],
+      "thumb": "assets/scars/sites/fizi-angote/thumb/2026-06-27.jpg",
+      "note": "Alluvial scars greatly expanded along the valleys"
+    }
+  ]
+}

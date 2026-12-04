@@ -1,0 +1,143 @@
+{
+  "source": "IPIS ASM mine-site visits (latest visit per site), DRC; n = 3469 sites",
+  "classification_default": "control: Mining police (polimin) and ANR counted as state bodies (IPIS types them ag_local)",
+  "classification_alt": "control_ipis: IPIS actor types used as coded",
+  "control": [
+    {
+      "regime": "No recorded armed actor",
+      "sites": 2144,
+      "pct": 61.8
+    },
+    {
+      "regime": "Non-state armed group",
+      "sites": 463,
+      "pct": 13.3
+    },
+    {
+      "regime": "State-force interference",
+      "sites": 501,
+      "pct": 14.4
+    },
+    {
+      "regime": "State presence only",
+      "sites": 237,
+      "pct": 6.8
+    },
+    {
+      "regime": "Mixed coercive control",
+      "sites": 124,
+      "pct": 3.6
+    }
+  ],
+  "control_ipis": [
+    {
+      "regime": "No recorded armed actor",
+      "sites": 2144,
+      "pct": 61.8
+    },
+    {
+      "regime": "Non-state armed group",
+      "sites": 493,
+      "pct": 14.2
+    },
+    {
+      "regime": "State-force interference",
+      "sites": 485,
+      "pct": 14.0
+    },
+    {
+      "regime": "State presence only",
+      "sites": 218,
+      "pct": 6.3
+    },
+    {
+      "regime": "Mixed coercive control",
+      "sites": 129,
+      "pct": 3.7
+    }
+  ],
+  "behaviours_site_share": [
+    {
+      "practice": "Taxing minerals",
+      "field": "TaxMinerals",
+      "sites": 872,
+      "pct": 25.1
+    },
+    {
+      "practice": "Pillage",
+      "field": "Pillage",
+      "sites": 174,
+      "pct": 5.0
+    },
+    {
+      "practice": "Buying minerals",
+      "field": "BuyMinerals",
+      "sites": 168,
+      "pct": 4.8
+    },
+    {
+      "practice": "Pit ownership",
+      "field": "PitOwnership",
+      "sites": 140,
+      "pct": 4.0
+    },
+    {
+      "practice": "Forced labour",
+      "field": "ForcedLabor",
+      "sites": 102,
+      "pct": 2.9
+    },
+    {
+      "practice": "Roadblock at entry",
+      "field": "Roadblock",
+      "sites": 90,
+      "pct": 2.6
+    }
+  ],
+  "any_of_six": {
+    "sites": 977,
+    "pct": 28.2
+  },
+  "behaviour_note": "A site can carry several practices; shares overlap and must not be summed.",
+  "taxation": {
+    "actor_recorded_sites": 1325,
+    "taxed_sites": 872,
+    "pct_of_actor_recorded": 65.8,
+    "by_control": {
+      "Non-state armed group": 326,
+      "State-force interference": 432,
+      "State presence only": 0,
+      "Mixed coercive control": 114
+    },
+    "state_taxing_sites": 528,
+    "nonstate_taxing_sites": 411,
+    "both": 67,
+    "ipis_coding": {
+      "state_taxing_sites": 517,
+      "nonstate_taxing_sites": 413,
+      "both": 58
+    }
+  },
+  "actor_recorded_by_last_visit": {
+    "2009-2015": 561,
+    "2016-2020": 190,
+    "2021-2026": 574
+  },
+  "actor_sites": {
+    "FARDC (national army)": 867,
+    "Maï-Maï (unspecified)": 280,
+    "Police": 150,
+    "NDC (Nduma Defence of Congo)": 108,
+    "Raia Mutomboki": 85,
+    "FDLR": 49,
+    "Mining police": 44,
+    "Other armed actor": 42,
+    "NDC-R": 28,
+    "ANR (intelligence)": 14,
+    "ADF": 13,
+    "UPLC": 13,
+    "FRPI": 10,
+    "Nyatura": 2
+  },
+  "absent_groups_note": "No M23/AFC or CODECO codes appear in this dataset."
+}

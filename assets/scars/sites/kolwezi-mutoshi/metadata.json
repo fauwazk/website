@@ -1,0 +1,90 @@
+{
+  "id": "kolwezi-mutoshi",
+  "name": "Kolwezi – Mutoshi",
+  "ipis_mine": "Mutoshi",
+  "longitude": 25.53352,
+  "latitude": -10.68675,
+  "province": "Lualaba",
+  "territoire": "Ville de Kolwezi",
+  "mineral_group": "cuco",
+  "mineral_label": "Copper / cobalt",
+  "ipis_category": "Copper / cobalt",
+  "hex_regime": "Gold + copper/cobalt",
+  "hex_acled_events_2021_2026": 12,
+  "transformation": "Active pit → flooded pit → encircled by settlement and new industry (deep-time example)",
+  "anchor": false,
+  "anchor_order": null,
+  "camera": {
+    "center": [
+      25.533,
+      -10.688
+    ],
+    "eye_alt_ft": 29528,
+    "panned": false
+  },
+  "crop": {
+    "x0": 0,
+    "y0": 0,
+    "x1": 3760,
+    "y1": 2160,
+    "reason": "Removes an 80 px strip of different-date imagery on the right edge of the 2022 image; the identical crop is applied to all three dates, so they stay spatially comparable; the bottom-left credit is untouched"
+  },
+  "dates": [
+    "1985-12-30",
+    "2009-07-06",
+    "2022-10-02"
+  ],
+  "images": [
+    {
+      "date": "1985-12-30",
+      "credit": "Imagery © Google Earth / Landsat / Copernicus",
+      "provider": "Landsat / Copernicus",
+      "source_file": "datasets/map 2 - the scar/imagery/Kolwezi-Mutoshi_1985-12-30.jpg",
+      "source_px": [
+        3840,
+        2160
+      ],
+      "web": "assets/scars/sites/kolwezi-mutoshi/web/1985-12-30.jpg",
+      "web_px": [
+        2560,
+        1471
+      ],
+      "thumb": "assets/scars/sites/kolwezi-mutoshi/thumb/1985-12-30.jpg",
+      "note": "Coarse Landsat (about 30 m); pit dry and actively mined; faint cloud-edge outlines belong to the source mosaic"
+    },
+    {
+      "date": "2009-07-06",
+      "credit": "Imagery © Google Earth / Maxar Technologies",
+      "provider": "Maxar Technologies",
+      "source_file": "datasets/map 2 - the scar/imagery/Kolwezi-Mutoshi_2009-07-06.jpg",
+      "source_px": [
+        3840,
+        2160
+      ],
+      "web": "assets/scars/sites/kolwezi-mutoshi/web/2009-07-06.jpg",
+      "web_px": [
+        2560,
+        1471
+      ],
+      "thumb": "assets/scars/sites/kolwezi-mutoshi/thumb/2009-07-06.jpg",
+      "note": "Pit flooded; settlement mostly to the south-west"
+    },
+    {
+      "date": "2022-10-02",
+      "credit": "Imagery © Google Earth / Maxar Technologies",
+      "provider": "Maxar Technologies",
+      "source_file": "datasets/map 2 - the scar/imagery/Kolwezi-Mutoshi_2022-10-02.jpg",
+      "source_px": [
+        3840,
+        2160
+      ],
+      "web": "assets/scars/sites/kolwezi-mutoshi/web/2022-10-02.jpg",
+      "web_px": [
+        2560,
+        1471
+      ],
+      "thumb": "assets/scars/sites/kolwezi-mutoshi/thumb/2022-10-02.jpg",
+      "note": "Settlement surrounds the pit; new industrial compound at top right"
+    }
+  ]
+}

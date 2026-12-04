@@ -1,0 +1,138 @@
+[
+  {
+    "item": "Extractive Intensity Cartogram — Methodology",
+    "text": ""
+  },
+  {
+    "item": "Purpose",
+    "text": "Country weight representing gross mine-production value of a selected commodity basket relative to national GDP."
+  },
+  {
+    "item": "Period",
+    "text": "2021–2025. Calculate each year separately, then average the five annual ratios."
+  },
+  {
+    "item": "Annual production value",
+    "text": "For each included commodity: country mine-production quantity × same-year commodity price. Sum across commodities."
+  },
+  {
+    "item": "Annual intensity",
+    "text": "Annual selected-mineral production value ÷ annual GDP (current US$)."
+  },
+  {
+    "item": "Final weight",
+    "text": "Arithmetic mean of the five annual intensity ratios. Cartogram_Weight_PctGDP is the same value expressed as percentage points."
+  },
+  {
+    "item": "Included commodities",
+    "text": "Cobalt; copper; lead; tin; nickel; zinc; gold; platinum; silver; iron ore; phosphate rock."
+  },
+  {
+    "item": "Production data",
+    "text": "USGS Mineral Commodity Summaries: MCS2023 for 2021, MCS2024 for 2022–2023, MCS2026 for 2024–2025. World mine-production rows only."
+  },
+  {
+    "item": "Prices",
+    "text": "World Bank Pink Sheet annual nominal prices for all included commodities except cobalt. Cobalt uses USGS MCS2026 annual LME cash price."
+  },
+  {
+    "item": "GDP",
+    "text": "World Bank World Development Indicators: GDP (current US$), NY.GDP.MKTP.CD."
+  },
+  {
+    "item": "Strict five-year rule",
+    "text": "Only rows with all five annual ratios receive a 5-year average, cartogram weight, and strict rank. Missing production is not silently treated as zero."
+  },
+  {
+    "item": "Coverage limitation",
+    "text": "This is an 11-commodity basket, not all minerals. USGS world tables list major producers and aggregate smaller producers into “Other countries”."
+  },
+  {
+    "item": "Iron ore assumption",
+    "text": "USGS usable-ore production × World Bank 62% Fe CFR China price. Grade differences are not adjusted."
+  },
+  {
+    "item": "What this is not",
+    "text": "Not mineral reserves, mineral rent, profit, tax revenue, retained value, or welfare. It is a gross production-value proxy for extractive intensity."
+  },
+  {
+    "item": "Interpretation",
+    "text": "A larger weight means the gross value of the included mined commodities is large relative to the size of the national economy."
+  },
+  {
+    "item": "Source URL — USGS MCS2023",
+    "text": "https://www.usgs.gov/data/us-geological-survey-mineral-commodity-summaries-2023-data-release"
+  },
+  {
+    "item": "Source URL — USGS MCS2024",
+    "text": "https://www.usgs.gov/data/mineral-commodity-summaries-2024-data-release"
+  },
+  {
+    "item": "Source URL — USGS MCS2026",
+    "text": "https://www.usgs.gov/data/mineral-commodity-summaries-2026-data-release"
+  },
+  {
+    "item": "Source URL — World Bank GDP",
+    "text": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD"
+  },
+  {
+    "item": "Source URL — World Bank Pink Sheet",
+    "text": "https://www.worldbank.org/en/research/commodity-markets"
+  },
+  {
+    "item": "Complete-world cartogram tab",
+    "text": "World_Cartogram_Complete contains 195 sovereign states (193 UN members plus Palestine and Vatican City) for a stable ArcGIS join."
+  },
+  {
+    "item": "Analytical vs render value",
+    "text": "Analytical_Index_PctGDP is blank where no complete five-year comparable production series exists. Cartogram_Render_Weight_PctGDP uses a technical baseline only for those blank cases."
+  },
+  {
+    "item": "Technical baseline",
+    "text": "0.01% of GDP. This is deliberately below the smallest observed complete analytical value in the current dataset and is not a measured estimate."
+  },
+  {
+    "item": "Map symbology",
+    "text": "Countries without a measured complete series should be symbolised separately (for example, light grey) so the technical baseline is never read as analytical data."
+  },
+  {
+    "item": "Cartogram transformation fields",
+    "text": "World_Cartogram_Complete includes the raw render weight plus five monotonic transforms (square root, power 0.6, log1p, power 0.4, and power 0.3) so the visual spread can be moderated without changing country rank."
+  },
+  {
+    "item": "Weight_Sqrt",
+    "text": "SQRT(Cartogram_Render_Weight_PctGDP). Compresses extreme values strongly while preserving rank."
+  },
+  {
+    "item": "Weight_Power06",
+    "text": "POWER(Cartogram_Render_Weight_PctGDP, 0.6). Moderate compression; recommended as the first alternative to the raw weight."
+  },
+  {
+    "item": "Weight_Log1p",
+    "text": "LN(1 + Cartogram_Render_Weight_PctGDP). Strongest compression of high values; useful only if the power transform remains too extreme."
+  },
+  {
+    "item": "Projection note",
+    "text": "Projection affects the starting geometry, not the underlying analytical weights. Equal Earth is appropriate for a global area comparison; Web Mercator can be used for familiarity but already enlarges high latitudes before cartogram distortion, so it is less neutral for area-based comparison."
+  },
+  {
+    "item": "Weight_Sqrt",
+    "text": "POWER(Cartogram_Render_Weight_PctGDP, 0.4). Stronger compression than 0.6 or square root; a good next test when the cartogram still feels too extreme."
+  },
+  {
+    "item": "Weight_Power06",
+    "text": "POWER(Cartogram_Render_Weight_PctGDP, 0.3). Very strong compression; brings high and low weights much closer together while preserving ordering."
+  },
+  {
+    "item": "Weight_Sqrt",
+    "text": "Median of Analytical_Index_PctGDP across measured countries only: MEDIAN(World_Cartogram_Complete!C6:C200). Blank analytical rows are ignored by MEDIAN."
+  },
+  {
+    "item": "Weight_Sqrt",
+    "text": "Median + 0.50 × (Raw render weight − Median). Retains 50% of each country's original distance from the median, pulling both extremes inward while preserving ordering."
+  },
+  {
+    "item": "Weight_Sqrt",
+    "text": "Median + 0.35 × (Raw render weight − Median). Retains 35% of each country's original distance from the median; stronger compression and the recommended next cartogram test."
+  }
+]

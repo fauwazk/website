@@ -1,0 +1,66 @@
+{
+  "id": "kolwezi-kamilombe",
+  "name": "Kolwezi – Kamilombe",
+  "ipis_mine": "Kamilombe",
+  "longitude": 25.40688,
+  "latitude": -10.74263,
+  "province": "Lualaba",
+  "territoire": "Kolwezi",
+  "mineral_group": "cuco",
+  "mineral_label": "Copper / cobalt",
+  "ipis_category": "Copper / cobalt",
+  "hex_regime": "Copper/cobalt only",
+  "hex_acled_events_2021_2026": 0,
+  "transformation": "Worker housing → open pits",
+  "anchor": true,
+  "anchor_order": 1,
+  "camera": {
+    "center": [
+      25.395,
+      -10.745
+    ],
+    "eye_alt_ft": 22966,
+    "panned": false
+  },
+  "crop": null,
+  "dates": [
+    "2004-09-10",
+    "2022-10-02"
+  ],
+  "images": [
+    {
+      "date": "2004-09-10",
+      "credit": "Imagery © Google Earth / Maxar Technologies",
+      "provider": "Maxar Technologies",
+      "source_file": "datasets/map 2 - the scar/imagery/Kolwezi-Kamilombe_2004-09-10.jpg",
+      "source_px": [
+        3840,
+        2160
+      ],
+      "web": "assets/scars/sites/kolwezi-kamilombe/web/2004-09-10.jpg",
+      "web_px": [
+        2560,
+        1440
+      ],
+      "thumb": "assets/scars/sites/kolwezi-kamilombe/thumb/2004-09-10.jpg",
+      "note": "Flooded pits; worker-housing grid in centre"
+    },
+    {
+      "date": "2022-10-02",
+      "credit": "Imagery © Google Earth / Maxar Technologies",
+      "provider": "Maxar Technologies",
+      "source_file": "datasets/map 2 - the scar/imagery/Kolwezi-Kamilombe_2022-10-02.jpg",
+      "source_px": [
+        3840,
+        2160
+      ],
+      "web": "assets/scars/sites/kolwezi-kamilombe/web/2022-10-02.jpg",
+      "web_px": [
+        2560,
+        1440
+      ],
+      "thumb": "assets/scars/sites/kolwezi-kamilombe/thumb/2022-10-02.jpg",
+      "note": "Housing grid replaced by open pits; processing plant at right"
+    }
+  ]
+}
